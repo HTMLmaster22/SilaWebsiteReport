@@ -1,15 +1,14 @@
 {
   "reportMonth": "2026-11",
   "seriesStart": "2025-08",
-  "mobilePerfPrev": 53,
-  "mobilePerfNow": 87,
+  "mobilePerfPrev": 87,
+  "mobilePerfNow": 82,
   "desktopPerfScore": 99,
   "monthLabels": {
     "ar": [
       "يونيو",
       "يونيو",
       "يونيو",
-      "يونيو",
       "يوليو",
       "يوليو",
       "يوليو",
@@ -28,6 +27,7 @@
       "أكتوبر",
       "أكتوبر",
       "أكتوبر",
+      "نوفمبر",
       "نوفمبر",
       "نوفمبر",
       "نوفمبر"
@@ -36,7 +36,6 @@
       "Jun",
       "Jun",
       "Jun",
-      "Jun",
       "Jul",
       "Jul",
       "Jul",
@@ -55,6 +54,7 @@
       "Oct",
       "Oct",
       "Oct",
+      "Nov",
       "Nov",
       "Nov",
       "Nov"
@@ -76,7 +76,6 @@
     {
       "key": "lcp",
       "data": [
-        3400,
         3548,
         3637,
         3574,
@@ -100,13 +99,13 @@
         3362,
         3600,
         3616,
-        3665
+        3665,
+        3677
       ]
     },
     {
       "key": "inp",
       "data": [
-        187,
         183,
         188,
         187,
@@ -130,13 +129,13 @@
         360,
         374,
         340,
-        340
+        340,
+        362
       ]
     },
     {
       "key": "cls",
       "data": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -160,13 +159,13 @@
         0.03,
         0.04,
         0.05,
-        0.04
+        0.04,
+        0.03
       ]
     },
     {
       "key": "fcp",
       "data": [
-        2860,
         3023,
         3113,
         3075,
@@ -190,13 +189,13 @@
         2822,
         3050,
         3079,
-        3127
+        3127,
+        3149
       ]
     },
     {
       "key": "ttfb",
       "data": [
-        2247,
         2406,
         2491,
         2481,
@@ -220,7 +219,8 @@
         2453,
         2562,
         2648,
-        2685
+        2685,
+        2705
       ]
     }
   ],
@@ -228,13 +228,13 @@
     {
       "key": "d_fcp",
       "data": [
-        361
+        351
       ]
     },
     {
       "key": "d_lcp",
       "data": [
-        802
+        844
       ]
     },
     {
@@ -252,7 +252,7 @@
     {
       "key": "d_si",
       "data": [
-        1198
+        571
       ]
     }
   ],
@@ -263,17 +263,17 @@
       "pos": 8,
       "page": 1,
       "tier": "strong",
-      "gscClicks": 41,
-      "gscImpressions": 3573
+      "gscClicks": 42,
+      "gscImpressions": 3918
     },
     {
       "ar": "توظيف السعوديين",
       "en": "Saudi hiring (توظيف السعوديين)",
-      "pos": 8,
+      "pos": 7,
       "page": 1,
       "tier": "strong",
       "gscClicks": 0,
-      "gscImpressions": 16
+      "gscImpressions": 19
     },
     {
       "ar": "خدمات التوطين",
@@ -289,16 +289,16 @@
       "page": 1,
       "tier": "strong",
       "gscClicks": 1,
-      "gscImpressions": 85
+      "gscImpressions": 83
     },
     {
       "ar": "اسناد السعوديين",
       "en": "Saudi outsourcing (اسناد السعوديين)",
-      "pos": 3,
+      "pos": 2,
       "page": 2,
       "tier": "weak",
       "gscClicks": 1,
-      "gscImpressions": 45
+      "gscImpressions": 47
     },
     {
       "ar": "شركة صلة",
@@ -306,8 +306,8 @@
       "pos": 2,
       "page": 1,
       "tier": "strong",
-      "gscClicks": 229,
-      "gscImpressions": 1323
+      "gscClicks": 219,
+      "gscImpressions": 1281
     },
     {
       "ar": "صلة تمكين",
@@ -316,7 +316,7 @@
       "page": 1,
       "tier": "strong",
       "gscClicks": 20,
-      "gscImpressions": 54
+      "gscImpressions": 59
     },
     {
       "ar": "silah",
@@ -324,8 +324,8 @@
       "pos": 3,
       "page": 1,
       "tier": "strong",
-      "gscClicks": 46,
-      "gscImpressions": 316
+      "gscClicks": 45,
+      "gscImpressions": 311
     },
     {
       "ar": "شركة توظيف",
@@ -335,8 +335,8 @@
       "tier": "strong",
       "searchVolume": 2400,
       "searchVolumeSource": "Google Ads Keyword Planner, SA, Arabic, Sep 2025-Aug 2026",
-      "gscClicks": 1,
-      "gscImpressions": 184
+      "gscClicks": 2,
+      "gscImpressions": 181
     },
     {
       "ar": "مكتب توظيف",
@@ -347,7 +347,7 @@
       "searchVolume": 720,
       "searchVolumeSource": "Google Ads Keyword Planner, SA, Arabic, Sep 2025-Aug 2026",
       "gscClicks": 0,
-      "gscImpressions": 18
+      "gscImpressions": 23
     },
     {
       "ar": "نسب التوطين",
@@ -367,7 +367,7 @@
       "searchVolume": 1600,
       "searchVolumeSource": "Google Ads Keyword Planner, SA, Arabic, Sep 2025-Aug 2026",
       "gscClicks": 0,
-      "gscImpressions": 12
+      "gscImpressions": 15
     },
     {
       "ar": "شركة مراكز اتصال",
@@ -389,7 +389,7 @@
       "searchVolume": 210,
       "searchVolumeSource": "Google Ads Keyword Planner, SA, Arabic, Sep 2025-Aug 2026",
       "gscClicks": 0,
-      "gscImpressions": 12
+      "gscImpressions": 15
     }
   ],
   "pages": [
@@ -422,6 +422,10 @@
         "2026-11": {
           "mobile": 87,
           "desktop": 99
+        },
+        "2026-12": {
+          "mobile": 82,
+          "desktop": 99
         }
       }
     }
@@ -433,7 +437,7 @@
       "nameAr": "حلول التوظيف والتوطين",
       "nameEn": "حلول التوظيف والتوطين",
       "url": "https://www.silah.com.sa/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -602,7 +606,7 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 87,
+      "mobileScore": 82,
       "unusedCssKb": 24,
       "unusedJsKb": 0,
       "seoIssues": [],
@@ -611,28 +615,28 @@
       "inboundInternalLinks": 42,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 76,
+      "seoScore": 74,
       "competesWith": [
         {
-          "query": "عن بعد",
-          "impressions": 405,
+          "query": "خدمات التوظيف",
+          "impressions": 198,
           "otherPages": [
-            "https://www.silah.com.sa/jobs/",
-            "https://www.silah.com.sa/services/full-time-or-part-time-remote-employee/"
-          ]
-        },
-        {
-          "query": "تمكين وظائف",
-          "impressions": 319,
-          "otherPages": [
-            "https://dhamanclinics.silah.com.sa/v2/"
+            "https://www.silah.com.sa/jobs/"
           ]
         },
         {
           "query": "شركة",
-          "impressions": 197,
+          "impressions": 174,
           "otherPages": [
             "https://www.silah.com.sa/jobs/"
+          ]
+        },
+        {
+          "query": "منصه العمل عن بعد",
+          "impressions": 108,
+          "otherPages": [
+            "https://www.silah.com.sa/jobs/",
+            "https://support.silah.com.sa/hc/ar/articles/201924331-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D9%8A-%D9%8A%D9%85%D9%83%D9%86-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85-%D8%A8%D9%87%D8%A7-%D8%B9%D9%86-%D8%A8%D8%B9%D8%AF/"
           ]
         }
       ],
@@ -666,8 +670,8 @@
           "code": "mobile_performance_below_target",
           "owner": "it",
           "severity": "medium",
-          "labelAr": "أداء الجوال دون الهدف (87/100)",
-          "labelEn": "Mobile performance below target (87/100)"
+          "labelAr": "أداء الجوال دون الهدف (82/100)",
+          "labelEn": "Mobile performance below target (82/100)"
         },
         {
           "code": "keyword_cannibalization",
@@ -678,25 +682,25 @@
           "detail": {
             "queries": [
               {
-                "query": "عن بعد",
-                "impressions": 405,
+                "query": "خدمات التوظيف",
+                "impressions": 198,
                 "otherPages": [
-                  "https://www.silah.com.sa/jobs/",
-                  "https://www.silah.com.sa/services/full-time-or-part-time-remote-employee/"
-                ]
-              },
-              {
-                "query": "تمكين وظائف",
-                "impressions": 319,
-                "otherPages": [
-                  "https://dhamanclinics.silah.com.sa/v2/"
+                  "https://www.silah.com.sa/jobs/"
                 ]
               },
               {
                 "query": "شركة",
-                "impressions": 197,
+                "impressions": 174,
                 "otherPages": [
                   "https://www.silah.com.sa/jobs/"
+                ]
+              },
+              {
+                "query": "منصه العمل عن بعد",
+                "impressions": 108,
+                "otherPages": [
+                  "https://www.silah.com.sa/jobs/",
+                  "https://support.silah.com.sa/hc/ar/articles/201924331-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D9%8A-%D9%8A%D9%85%D9%83%D9%86-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85-%D8%A8%D9%87%D8%A7-%D8%B9%D9%86-%D8%A8%D8%B9%D8%AF/"
                 ]
               }
             ]
@@ -709,7 +713,7 @@
       "nameAr": "طلب باقة",
       "nameEn": "طلب باقة",
       "url": "https://www.silah.com.sa/%d8%b7%d9%84%d8%a8-%d8%a8%d8%a7%d9%82%d8%a9/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": false,
         "typesFound": []
@@ -790,7 +794,7 @@
       "nameAr": "تطبيق صلة لقياس أداء الموظف عن بعد",
       "nameEn": "تطبيق صلة لقياس أداء الموظف عن بعد",
       "url": "https://www.silah.com.sa/%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%b5%d9%84%d8%a9/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": false,
         "typesFound": []
@@ -885,7 +889,7 @@
           "https://www.silah.com.sa/"
         ]
       },
-      "mobileScore": 72,
+      "mobileScore": 73,
       "unusedCssKb": 0,
       "unusedJsKb": 0,
       "seoIssues": [],
@@ -933,8 +937,8 @@
           "code": "mobile_performance_below_target",
           "owner": "it",
           "severity": "medium",
-          "labelAr": "أداء الجوال دون الهدف (72/100)",
-          "labelEn": "Mobile performance below target (72/100)"
+          "labelAr": "أداء الجوال دون الهدف (73/100)",
+          "labelEn": "Mobile performance below target (73/100)"
         }
       ]
     },
@@ -943,7 +947,7 @@
       "nameAr": "تشغيل تطبيقات الاقتصاد التشاركي",
       "nameEn": "تشغيل تطبيقات الاقتصاد التشاركي",
       "url": "https://www.silah.com.sa/%d8%aa%d8%b4%d8%ba%d9%8a%d9%84-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d8%a7%d9%84%d8%aa%d8%b4%d8%a7%d8%b1%d9%83%d9%8a/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -1050,8 +1054,8 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 99,
-      "unusedCssKb": 23,
+      "mobileScore": 100,
+      "unusedCssKb": 24,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-11",
@@ -1101,7 +1105,7 @@
       "nameAr": "أكاديمية صلة للتعليم الإلكتروني عن بعد",
       "nameEn": "أكاديمية صلة للتعليم الإلكتروني عن بعد",
       "url": "https://www.silah.com.sa/silah-academy-for-e-learning/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -1167,8 +1171,8 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 84,
-      "unusedCssKb": 22,
+      "mobileScore": 86,
+      "unusedCssKb": 24,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-11",
@@ -1176,7 +1180,7 @@
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 82,
+      "seoScore": 83,
       "competesWith": null,
       "issues": [
         {
@@ -1208,8 +1212,8 @@
           "code": "mobile_performance_below_target",
           "owner": "it",
           "severity": "medium",
-          "labelAr": "أداء الجوال دون الهدف (84/100)",
-          "labelEn": "Mobile performance below target (84/100)"
+          "labelAr": "أداء الجوال دون الهدف (86/100)",
+          "labelEn": "Mobile performance below target (86/100)"
         }
       ]
     },
@@ -1218,7 +1222,7 @@
       "nameAr": "مشكلة محدودية فرص العمل للمرأة السعودية",
       "nameEn": "مشكلة محدودية فرص العمل للمرأة السعودية",
       "url": "https://www.silah.com.sa/defining-the-problem/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -1284,8 +1288,8 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 99,
-      "unusedCssKb": 24,
+      "mobileScore": 100,
+      "unusedCssKb": 26,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-11",
@@ -1293,7 +1297,7 @@
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 79,
+      "seoScore": 78,
       "competesWith": null,
       "issues": [
         {
@@ -1328,7 +1332,7 @@
       "nameAr": "البنية التحتية",
       "nameEn": "البنية التحتية",
       "url": "https://www.silah.com.sa/infrastructure/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -1405,8 +1409,8 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 90,
-      "unusedCssKb": 22,
+      "mobileScore": 92,
+      "unusedCssKb": 24,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-11",
@@ -1414,7 +1418,7 @@
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 88,
+      "seoScore": 89,
       "competesWith": null,
       "issues": [
         {
@@ -1442,7 +1446,7 @@
       "nameAr": "الشروط والأحكام",
       "nameEn": "الشروط والأحكام",
       "url": "https://www.silah.com.sa/terms-and-conditions/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -1507,8 +1511,8 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 99,
-      "unusedCssKb": 23,
+      "mobileScore": 100,
+      "unusedCssKb": 25,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-11",
@@ -1516,7 +1520,7 @@
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 79,
+      "seoScore": 78,
       "competesWith": null,
       "issues": [
         {
@@ -1537,7 +1541,7 @@
       "nameAr": "دراسة مستقبل العمل لعام 2022م",
       "nameEn": "دراسة مستقبل العمل لعام 2022م",
       "url": "https://www.silah.com.sa/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%84%d8%b9%d8%a7%d9%85-2022%d9%85/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -1603,8 +1607,8 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 88,
-      "unusedCssKb": 22,
+      "mobileScore": 93,
+      "unusedCssKb": 24,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-11",
@@ -1612,7 +1616,7 @@
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 76,
+      "seoScore": 77,
       "competesWith": null,
       "issues": [
         {
@@ -1639,13 +1643,6 @@
           "severity": "high",
           "labelAr": "صفحة يتيمة — لا ترتبط بها أي صفحة أخرى",
           "labelEn": "Orphan page — no other scanned page links to it"
-        },
-        {
-          "code": "mobile_performance_below_target",
-          "owner": "it",
-          "severity": "medium",
-          "labelAr": "أداء الجوال دون الهدف (88/100)",
-          "labelEn": "Mobile performance below target (88/100)"
         }
       ]
     },
@@ -1654,7 +1651,7 @@
       "nameAr": "ميزة العمل عن بعد: المرونة المكانية والزمانية (دراسة عالمية)",
       "nameEn": "ميزة العمل عن بعد: المرونة المكانية والزمانية (دراسة عالمية)",
       "url": "https://www.silah.com.sa/%d9%85%d9%8a%d8%b2%d8%a9-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%85%d8%b1%d9%88%d9%86%d8%a9-%d8%a7%d9%84%d9%85%d9%83%d8%a7%d9%86%d9%8a%d8%a9-%d9%88%d8%a7%d9%84/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -1721,7 +1718,7 @@
         ]
       },
       "mobileScore": 88,
-      "unusedCssKb": 22,
+      "unusedCssKb": 24,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-11",
@@ -1782,7 +1779,7 @@
       "nameAr": "التقرير السنوي للعمل عن بعد 2018م (استطلاع رأي عالمي)",
       "nameEn": "التقرير السنوي للعمل عن بعد 2018م (استطلاع رأي عالمي)",
       "url": "https://www.silah.com.sa/%d8%a7%d9%84%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%86%d9%88%d9%8a-%d9%84%d9%84%d8%b9%d9%85%d9%84-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-2018%d9%85-%d8%a7%d8%b3%d8%aa%d8%b7%d9%84%d8%a7%d8%b9/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -1848,8 +1845,8 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 92,
-      "unusedCssKb": 22,
+      "mobileScore": 98,
+      "unusedCssKb": 24,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-11",
@@ -1857,7 +1854,7 @@
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 77,
+      "seoScore": 78,
       "competesWith": null,
       "issues": [
         {
@@ -1892,7 +1889,7 @@
       "nameAr": "سياسة الخصوصية",
       "nameEn": "سياسة الخصوصية",
       "url": "https://www.silah.com.sa/privacy-policy/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -1958,7 +1955,7 @@
         ]
       },
       "mobileScore": 100,
-      "unusedCssKb": 23,
+      "unusedCssKb": 24,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-11",
@@ -1994,7 +1991,7 @@
       "nameAr": "من هم عملاء شركة صلة",
       "nameEn": "من هم عملاء شركة صلة",
       "url": "https://www.silah.com.sa/who-our-clients/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -2060,7 +2057,7 @@
         ]
       },
       "mobileScore": 99,
-      "unusedCssKb": 24,
+      "unusedCssKb": 26,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-11",
@@ -2068,7 +2065,7 @@
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 97,
+      "seoScore": 96,
       "competesWith": null,
       "issues": [
         {
@@ -2096,7 +2093,7 @@
       "nameAr": "حاسبة تكلفة التوظيف",
       "nameEn": "حاسبة تكلفة التوظيف",
       "url": "https://www.silah.com.sa/business-center-cost/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -2167,16 +2164,16 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 34,
+      "mobileScore": 26,
       "unusedCssKb": 144,
-      "unusedJsKb": 1410,
+      "unusedJsKb": 1411,
       "seoIssues": [],
       "psiCheckedMonth": "2026-11",
       "psiFresh": true,
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 48,
+      "seoScore": 46,
       "competesWith": null,
       "issues": [
         {
@@ -2208,8 +2205,8 @@
           "code": "mobile_performance_poor",
           "owner": "it",
           "severity": "high",
-          "labelAr": "أداء الجوال ضعيف (34/100)",
-          "labelEn": "Poor mobile performance (34/100)"
+          "labelAr": "أداء الجوال ضعيف (26/100)",
+          "labelEn": "Poor mobile performance (26/100)"
         },
         {
           "code": "unused_css_high",
@@ -2222,8 +2219,8 @@
           "code": "unused_js_high",
           "owner": "it",
           "severity": "medium",
-          "labelAr": "JavaScript غير مستخدم (1410KB)",
-          "labelEn": "High unused JavaScript (1410KB)"
+          "labelAr": "JavaScript غير مستخدم (1411KB)",
+          "labelEn": "High unused JavaScript (1411KB)"
         }
       ]
     },
@@ -2232,7 +2229,7 @@
       "nameAr": "حاسبة تكاليف التوظيف",
       "nameEn": "حاسبة تكاليف التوظيف",
       "url": "https://www.silah.com.sa/remote-working-cost-calculator/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -2302,16 +2299,16 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 26,
+      "mobileScore": 28,
       "unusedCssKb": 144,
-      "unusedJsKb": 1410,
+      "unusedJsKb": 1412,
       "seoIssues": [],
       "psiCheckedMonth": "2026-11",
       "psiFresh": true,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 46,
+      "seoScore": 47,
       "competesWith": null,
       "issues": [
         {
@@ -2336,8 +2333,8 @@
           "code": "mobile_performance_poor",
           "owner": "it",
           "severity": "high",
-          "labelAr": "أداء الجوال ضعيف (26/100)",
-          "labelEn": "Poor mobile performance (26/100)"
+          "labelAr": "أداء الجوال ضعيف (28/100)",
+          "labelEn": "Poor mobile performance (28/100)"
         },
         {
           "code": "unused_css_high",
@@ -2350,8 +2347,8 @@
           "code": "unused_js_high",
           "owner": "it",
           "severity": "medium",
-          "labelAr": "JavaScript غير مستخدم (1410KB)",
-          "labelEn": "High unused JavaScript (1410KB)"
+          "labelAr": "JavaScript غير مستخدم (1412KB)",
+          "labelEn": "High unused JavaScript (1412KB)"
         }
       ]
     },
@@ -2360,7 +2357,7 @@
       "nameAr": "الخدمات والحلول",
       "nameEn": "الخدمات والحلول",
       "url": "https://www.silah.com.sa/services-and-solutions/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -2485,7 +2482,7 @@
       "nameAr": "تحدث إلينا الآن",
       "nameEn": "تحدث إلينا الآن",
       "url": "https://www.silah.com.sa/talk-to-us-now/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -2589,7 +2586,7 @@
       "nameAr": "بوت خدمة العملاء ... أعلى مستويات الرضى",
       "nameEn": "بوت خدمة العملاء ... أعلى مستويات الرضى",
       "url": "https://www.silah.com.sa/customer-service-bot/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -2699,7 +2696,7 @@
       "nameAr": "Broadcast - المكالمات الآلية",
       "nameEn": "Broadcast - المكالمات الآلية",
       "url": "https://www.silah.com.sa/auto-calls/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -2790,7 +2787,15 @@
       "duplicateTitleWith": null,
       "excludedFromScore": false,
       "seoScore": 75,
-      "competesWith": null,
+      "competesWith": [
+        {
+          "query": "الاتصال المباشر",
+          "impressions": 35,
+          "otherPages": [
+            "https://www.silah.com.sa/services/direct-support-service-for-government-and-business/"
+          ]
+        }
+      ],
       "issues": [
         {
           "code": "alt_text_missing",
@@ -2816,6 +2821,24 @@
           "severity": "medium",
           "labelAr": "أداء الجوال دون الهدف (72/100)",
           "labelEn": "Mobile performance below target (72/100)"
+        },
+        {
+          "code": "keyword_cannibalization",
+          "owner": "marketing",
+          "severity": "medium",
+          "labelAr": "تتنافس مع صفحة أخرى على نفس عبارات البحث في Google",
+          "labelEn": "Competes with another of our pages for the same Google searches",
+          "detail": {
+            "queries": [
+              {
+                "query": "الاتصال المباشر",
+                "impressions": 35,
+                "otherPages": [
+                  "https://www.silah.com.sa/services/direct-support-service-for-government-and-business/"
+                ]
+              }
+            ]
+          }
         }
       ]
     },
@@ -2824,7 +2847,7 @@
       "nameAr": "نظام صلة لقياس الإنتاجية",
       "nameEn": "نظام صلة لقياس الإنتاجية",
       "url": "https://www.silah.com.sa/silah-system-for-productivity-monitoring/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -2944,7 +2967,7 @@
       "nameAr": "طبيعة الوظائف التي يمكن القيام بها عن بعد",
       "nameEn": "طبيعة الوظائف التي يمكن القيام بها عن بعد",
       "url": "https://www.silah.com.sa/telework-success/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -3054,7 +3077,7 @@
       "nameAr": "حول صلة",
       "nameEn": "حول صلة",
       "url": "https://www.silah.com.sa/about-us/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -3224,7 +3247,7 @@
       "nameAr": "وحدة الأبحاث والدراسات",
       "nameEn": "وحدة الأبحاث والدراسات",
       "url": "https://www.silah.com.sa/researches-and-studies-unit/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -3349,7 +3372,7 @@
       "nameAr": "ما رأي عملائنا بنا؟",
       "nameEn": "ما رأي عملائنا بنا؟",
       "url": "https://www.silah.com.sa/customer-review/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -3458,7 +3481,7 @@
       "nameAr": "بناء وتشغيل مراكز الأعمال",
       "nameEn": "بناء وتشغيل مراكز الأعمال",
       "url": "https://www.silah.com.sa/building-and-operating-business-centers/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -3623,7 +3646,7 @@
       "nameAr": "WhatsApp",
       "nameEn": "WhatsApp",
       "url": "https://www.silah.com.sa/whatsapp/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": false,
         "typesFound": []
@@ -3734,7 +3757,7 @@
       "nameAr": "مكتبة الفيديو",
       "nameEn": "مكتبة الفيديو",
       "url": "https://www.silah.com.sa/video-library/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -3848,7 +3871,7 @@
       "nameAr": "ضريبة القيمة المضافة",
       "nameEn": "ضريبة القيمة المضافة",
       "url": "https://www.silah.com.sa/%d8%b6%d8%b1%d9%8a%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d9%8a%d9%85%d8%a9-%d8%a7%d9%84%d9%85%d8%b6%d8%a7%d9%81%d8%a9/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -3968,7 +3991,7 @@
       "nameAr": "Technology Recruitment Solutions",
       "nameEn": "Technology Recruitment Solutions",
       "url": "https://www.silah.com.sa/technology-recruitment-solutions/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -4141,7 +4164,7 @@
       "nameAr": "احصل على تسعيرة",
       "nameEn": "احصل على تسعيرة",
       "url": "https://www.silah.com.sa/get-a-quote-new/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -4251,7 +4274,7 @@
       "nameAr": "خدمات توطين المهن الفنية الهندسية",
       "nameEn": "Engineering Technician Localization",
       "url": "https://www.silah.com.sa/engineering-technician-center/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -4355,7 +4378,7 @@
       "nameAr": "التوظيف",
       "nameEn": "التوظيف",
       "url": "https://www.silah.com.sa/jobs/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -4449,25 +4472,25 @@
       "seoScore": 84,
       "competesWith": [
         {
-          "query": "عن بعد",
-          "impressions": 405,
+          "query": "خدمات التوظيف",
+          "impressions": 198,
           "otherPages": [
-            "https://www.silah.com.sa/",
-            "https://www.silah.com.sa/services/full-time-or-part-time-remote-employee/"
+            "https://www.silah.com.sa/"
           ]
         },
         {
           "query": "شركة",
-          "impressions": 197,
+          "impressions": 174,
           "otherPages": [
             "https://www.silah.com.sa/"
           ]
         },
         {
-          "query": "خدمات التوظيف",
-          "impressions": 182,
+          "query": "منصه العمل عن بعد",
+          "impressions": 108,
           "otherPages": [
-            "https://www.silah.com.sa/"
+            "https://www.silah.com.sa/",
+            "https://support.silah.com.sa/hc/ar/articles/201924331-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D9%8A-%D9%8A%D9%85%D9%83%D9%86-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85-%D8%A8%D9%87%D8%A7-%D8%B9%D9%86-%D8%A8%D8%B9%D8%AF/"
           ]
         }
       ],
@@ -4510,25 +4533,25 @@
           "detail": {
             "queries": [
               {
-                "query": "عن بعد",
-                "impressions": 405,
+                "query": "خدمات التوظيف",
+                "impressions": 198,
                 "otherPages": [
-                  "https://www.silah.com.sa/",
-                  "https://www.silah.com.sa/services/full-time-or-part-time-remote-employee/"
+                  "https://www.silah.com.sa/"
                 ]
               },
               {
                 "query": "شركة",
-                "impressions": 197,
+                "impressions": 174,
                 "otherPages": [
                   "https://www.silah.com.sa/"
                 ]
               },
               {
-                "query": "خدمات التوظيف",
-                "impressions": 182,
+                "query": "منصه العمل عن بعد",
+                "impressions": 108,
                 "otherPages": [
-                  "https://www.silah.com.sa/"
+                  "https://www.silah.com.sa/",
+                  "https://support.silah.com.sa/hc/ar/articles/201924331-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D9%8A-%D9%8A%D9%85%D9%83%D9%86-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85-%D8%A8%D9%87%D8%A7-%D8%B9%D9%86-%D8%A8%D8%B9%D8%AF/"
                 ]
               }
             ]
@@ -4541,7 +4564,7 @@
       "nameAr": "مقارنة الباقات",
       "nameEn": "مقارنة الباقات",
       "url": "https://www.silah.com.sa/compare-packages/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -4676,7 +4699,7 @@
       "nameAr": "بناء وتنفيذ خطة الإفصاح التدريبي",
       "nameEn": "Training Disclosure Plan",
       "url": "https://www.silah.com.sa/training-disclosure-services/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -4781,7 +4804,7 @@
       "nameAr": "التوطين عبر معاهد الشراكات الاستراتيجية",
       "nameEn": "OTJ Training via Strategic Partnerships",
       "url": "https://www.silah.com.sa/otj-training-services/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -4886,7 +4909,7 @@
       "nameAr": "اتصل بنا",
       "nameEn": "اتصل بنا",
       "url": "https://www.silah.com.sa/contact-us/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -4964,11 +4987,10 @@
       "competesWith": [
         {
           "query": "شركة صاة",
-          "impressions": 58,
+          "impressions": 35,
           "otherPages": [
             "https://www.silah.com.sa/",
-            "https://www.silah.com.sa/jobs/",
-            "http://www.silah.com.sa/"
+            "https://www.silah.com.sa/jobs/"
           ]
         }
       ],
@@ -5026,11 +5048,10 @@
             "queries": [
               {
                 "query": "شركة صاة",
-                "impressions": 58,
+                "impressions": 35,
                 "otherPages": [
                   "https://www.silah.com.sa/",
-                  "https://www.silah.com.sa/jobs/",
-                  "http://www.silah.com.sa/"
+                  "https://www.silah.com.sa/jobs/"
                 ]
               }
             ]
@@ -5043,7 +5064,7 @@
       "nameAr": "خدمات تعهيد الأعمال",
       "nameEn": "Business Outsourcing Services",
       "url": "https://www.silah.com.sa/outsourcing-services/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -5206,7 +5227,7 @@
       "nameAr": "خدمات مراكز الاتصال",
       "nameEn": "خدمات مراكز الاتصال",
       "url": "https://www.silah.com.sa/prices-packages-call-center-solutions/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -5315,7 +5336,7 @@
       "nameAr": "حلول متكاملة ترفع كفاءة أعمالك",
       "nameEn": "حلول متكاملة ترفع كفاءة أعمالك",
       "url": "https://www.silah.com.sa/request-quote/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -5426,7 +5447,7 @@
       "nameAr": "إدارة ملتقيات التوظيف والمعارض الإفتراضية",
       "nameEn": "إدارة ملتقيات التوظيف والمعارض الإفتراضية",
       "url": "https://www.silah.com.sa/virtual-events/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -5584,7 +5605,7 @@
       "nameAr": "المشاريع الحكومية",
       "nameEn": "المشاريع الحكومية",
       "url": "https://www.silah.com.sa/goverment-projects/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -5814,7 +5835,7 @@
       "nameAr": "خدمات الاستثمار الاجتماعي",
       "nameEn": "خدمات الاستثمار الاجتماعي",
       "url": "https://www.silah.com.sa/esnad-saudis/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -5960,7 +5981,7 @@
       "nameAr": "خدمات وحلول صلة",
       "nameEn": "خدمات وحلول صلة",
       "url": "https://www.silah.com.sa/solutions/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -6121,7 +6142,7 @@
       "nameAr": "خدمات توظيف السعوديين",
       "nameEn": "Saudi Hiring Services",
       "url": "https://www.silah.com.sa/%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d8%aa%d9%88%d8%b8%d9%8a%d9%81-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d9%8a%d9%86/",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "schema": {
         "hasExpectedType": true,
         "typesFound": [
@@ -6242,7 +6263,7 @@
   ],
   "pageHealthCheckedMonth": "2026-11",
   "seoScore": 100,
-  "bestPracticesScore": 100,
+  "bestPracticesScore": 96,
   "a11yScoreMobile": 100,
   "a11yScoreDesktop": 93,
   "lighthouseScoresCheckedMonth": "2026-11",
@@ -6305,7 +6326,7 @@
   "aiSearchReadinessCheckedMonth": "2026-11",
   "keywordsSource": "gsc",
   "keywordsCheckedMonth": "2026-11",
-  "lastRefreshedAt": "2026-11-29T09:17:02.431965+00:00",
+  "lastRefreshedAt": "2026-12-01T14:22:37.659791+00:00",
   "scanCoverage": {
     "source": "sitemap",
     "totalPages": 44,
@@ -6320,8 +6341,8 @@
   },
   "issueSummary": {
     "byOwner": {
-      "it": 29,
-      "marketing": 62,
+      "it": 28,
+      "marketing": 63,
       "shared": 43
     },
     "bySeverity": {
@@ -7864,8 +7885,8 @@
       {
         "id": "home",
         "nameAr": "حلول التوظيف والتوطين",
-        "seoScore": 76,
-        "mobileScore": 87,
+        "seoScore": 74,
+        "mobileScore": 82,
         "altIssueCount": 22,
         "schemaOk": true,
         "issueCount": 5
@@ -7883,7 +7904,7 @@
         "id": "%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%b5%d9%84%d8%a9",
         "nameAr": "تطبيق صلة لقياس أداء الموظف عن بعد",
         "seoScore": 58,
-        "mobileScore": 72,
+        "mobileScore": 73,
         "altIssueCount": 14,
         "schemaOk": false,
         "issueCount": 5
@@ -7892,7 +7913,7 @@
         "id": "%d8%aa%d8%b4%d8%ba%d9%8a%d9%84-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d8%a7%d9%84%d8%aa%d8%b4%d8%a7%d8%b1%d9%83%d9%8a",
         "nameAr": "تشغيل تطبيقات الاقتصاد التشاركي",
         "seoScore": 82,
-        "mobileScore": 99,
+        "mobileScore": 100,
         "altIssueCount": 10,
         "schemaOk": true,
         "issueCount": 4
@@ -7900,8 +7921,8 @@
       {
         "id": "silah-academy-for-e-learning",
         "nameAr": "أكاديمية صلة للتعليم الإلكتروني عن بعد",
-        "seoScore": 82,
-        "mobileScore": 84,
+        "seoScore": 83,
+        "mobileScore": 86,
         "altIssueCount": 2,
         "schemaOk": true,
         "issueCount": 4
@@ -7909,8 +7930,8 @@
       {
         "id": "defining-the-problem",
         "nameAr": "مشكلة محدودية فرص العمل للمرأة السعودية",
-        "seoScore": 79,
-        "mobileScore": 99,
+        "seoScore": 78,
+        "mobileScore": 100,
         "altIssueCount": 2,
         "schemaOk": true,
         "issueCount": 3
@@ -7918,8 +7939,8 @@
       {
         "id": "infrastructure",
         "nameAr": "البنية التحتية",
-        "seoScore": 88,
-        "mobileScore": 90,
+        "seoScore": 89,
+        "mobileScore": 92,
         "altIssueCount": 3,
         "schemaOk": true,
         "issueCount": 2
@@ -7927,8 +7948,8 @@
       {
         "id": "terms-and-conditions",
         "nameAr": "الشروط والأحكام",
-        "seoScore": 79,
-        "mobileScore": 99,
+        "seoScore": 78,
+        "mobileScore": 100,
         "altIssueCount": 2,
         "schemaOk": true,
         "issueCount": 1
@@ -7936,11 +7957,11 @@
       {
         "id": "%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%84%d8%b9%d8%a7%d9%85-2022%d9%85",
         "nameAr": "دراسة مستقبل العمل لعام 2022م",
-        "seoScore": 76,
-        "mobileScore": 88,
+        "seoScore": 77,
+        "mobileScore": 93,
         "altIssueCount": 2,
         "schemaOk": true,
-        "issueCount": 4
+        "issueCount": 3
       },
       {
         "id": "%d9%85%d9%8a%d8%b2%d8%a9-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%85%d8%b1%d9%88%d9%86%d8%a9-%d8%a7%d9%84%d9%85%d9%83%d8%a7%d9%86%d9%8a%d8%a9-%d9%88%d8%a7%d9%84",
@@ -7954,8 +7975,8 @@
       {
         "id": "%d8%a7%d9%84%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d9%86%d9%88%d9%8a-%d9%84%d9%84%d8%b9%d9%85%d9%84-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-2018%d9%85-%d8%a7%d8%b3%d8%aa%d8%b7%d9%84%d8%a7%d8%b9",
         "nameAr": "التقرير السنوي للعمل عن بعد 2018م (استطلاع رأي عالمي)",
-        "seoScore": 77,
-        "mobileScore": 92,
+        "seoScore": 78,
+        "mobileScore": 98,
         "altIssueCount": 2,
         "schemaOk": true,
         "issueCount": 3
@@ -7972,7 +7993,7 @@
       {
         "id": "who-our-clients",
         "nameAr": "من هم عملاء شركة صلة",
-        "seoScore": 97,
+        "seoScore": 96,
         "mobileScore": 99,
         "altIssueCount": 2,
         "schemaOk": true,
@@ -7981,8 +8002,8 @@
       {
         "id": "business-center-cost",
         "nameAr": "حاسبة تكلفة التوظيف",
-        "seoScore": 48,
-        "mobileScore": 34,
+        "seoScore": 46,
+        "mobileScore": 26,
         "altIssueCount": 3,
         "schemaOk": true,
         "issueCount": 6
@@ -7990,8 +8011,8 @@
       {
         "id": "remote-working-cost-calculator",
         "nameAr": "حاسبة تكاليف التوظيف",
-        "seoScore": 46,
-        "mobileScore": 26,
+        "seoScore": 47,
+        "mobileScore": 28,
         "altIssueCount": 3,
         "schemaOk": true,
         "issueCount": 5
@@ -8030,7 +8051,7 @@
         "mobileScore": 72,
         "altIssueCount": 5,
         "schemaOk": true,
-        "issueCount": 3
+        "issueCount": 4
       },
       {
         "id": "silah-system-for-productivity-monitoring",
@@ -8260,8 +8281,8 @@
     ]
   },
   "indexCleanup": {
-    "checkedAt": "2026-11-29",
-    "generatedAt": "2026-11-29T09:12:17+00:00",
+    "checkedAt": "2026-12-01",
+    "generatedAt": "2026-12-01T14:18:36+00:00",
     "source": "wordpress+live",
     "total": 142,
     "byStatus": {
@@ -11915,37 +11936,37 @@
         "pages": [
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/",
-            "impressions": 1382,
-            "clicks": 5,
+            "impressions": 1411,
+            "clicks": 6,
             "position": 4.9
           },
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/book/",
-            "impressions": 817,
-            "clicks": 2,
+            "impressions": 780,
+            "clicks": 3,
             "position": 8.9
           },
           {
             "url": "https://dhamanclinics.silah.com.sa/",
-            "impressions": 59,
+            "impressions": 10,
             "clicks": 0,
-            "position": 5.3
+            "position": 4.4
           }
         ],
-        "impressions": 2258
+        "impressions": 2201
       },
       {
         "query": "عيادات التمكين",
         "pages": [
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/",
-            "impressions": 1188,
+            "impressions": 1169,
             "clicks": 4,
             "position": 5.0
           },
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/book/",
-            "impressions": 611,
+            "impressions": 652,
             "clicks": 0,
             "position": 8.7
           },
@@ -11957,189 +11978,129 @@
           },
           {
             "url": "https://dhamanclinics.silah.com.sa/",
-            "impressions": 41,
+            "impressions": 16,
             "clicks": 0,
-            "position": 4.4
+            "position": 4.8
           }
         ],
-        "impressions": 1892
+        "impressions": 1889
       },
       {
         "query": "عيادة تمكين",
         "pages": [
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/",
-            "impressions": 268,
-            "clicks": 4,
+            "impressions": 266,
+            "clicks": 5,
             "position": 4.8
           },
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/book/",
-            "impressions": 183,
+            "impressions": 179,
             "clicks": 0,
-            "position": 7.7
+            "position": 7.6
           }
         ],
-        "impressions": 451
-      },
-      {
-        "query": "عن بعد",
-        "pages": [
-          {
-            "url": "https://www.silah.com.sa/",
-            "impressions": 305,
-            "clicks": 6,
-            "position": 8.5
-          },
-          {
-            "url": "https://www.silah.com.sa/jobs/",
-            "impressions": 79,
-            "clicks": 4,
-            "position": 11.1
-          },
-          {
-            "url": "https://www.silah.com.sa/services/full-time-or-part-time-remote-employee/",
-            "impressions": 21,
-            "clicks": 1,
-            "position": 13.8
-          }
-        ],
-        "impressions": 405
-      },
-      {
-        "query": "تمكين وظائف",
-        "pages": [
-          {
-            "url": "https://dhamanclinics.silah.com.sa/v2/",
-            "impressions": 254,
-            "clicks": 0,
-            "position": 10.6
-          },
-          {
-            "url": "https://www.silah.com.sa/",
-            "impressions": 65,
-            "clicks": 0,
-            "position": 11.6
-          }
-        ],
-        "impressions": 319
-      },
-      {
-        "query": "شركة",
-        "pages": [
-          {
-            "url": "https://www.silah.com.sa/jobs/",
-            "impressions": 126,
-            "clicks": 3,
-            "position": 25.4
-          },
-          {
-            "url": "https://www.silah.com.sa/",
-            "impressions": 71,
-            "clicks": 5,
-            "position": 64.8
-          }
-        ],
-        "impressions": 197
+        "impressions": 445
       },
       {
         "query": "خدمات التوظيف",
         "pages": [
           {
             "url": "https://www.silah.com.sa/jobs/",
-            "impressions": 94,
-            "clicks": 1,
-            "position": 8.6
+            "impressions": 111,
+            "clicks": 2,
+            "position": 8.8
           },
           {
             "url": "https://www.silah.com.sa/",
-            "impressions": 88,
+            "impressions": 87,
             "clicks": 0,
-            "position": 8.8
+            "position": 8.7
           }
         ],
-        "impressions": 182
+        "impressions": 198
       },
       {
-        "query": "عيادة التمكين",
+        "query": "شركة",
         "pages": [
           {
-            "url": "https://dhamanclinics.silah.com.sa/v2/",
-            "impressions": 88,
-            "clicks": 0,
-            "position": 5.4
+            "url": "https://www.silah.com.sa/jobs/",
+            "impressions": 109,
+            "clicks": 2,
+            "position": 26.9
           },
           {
-            "url": "https://dhamanclinics.silah.com.sa/v2/book/",
-            "impressions": 35,
-            "clicks": 0,
-            "position": 7.8
+            "url": "https://www.silah.com.sa/",
+            "impressions": 65,
+            "clicks": 4,
+            "position": 66.2
           }
         ],
-        "impressions": 123
+        "impressions": 174
       },
       {
         "query": "عيادات التمكين جدة",
         "pages": [
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/",
-            "impressions": 83,
+            "impressions": 90,
             "clicks": 0,
-            "position": 4.6
+            "position": 4.5
           },
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/book/",
-            "impressions": 31,
+            "impressions": 39,
             "clicks": 0,
             "position": 9.9
           }
         ],
-        "impressions": 114
+        "impressions": 129
       },
       {
-        "query": "عيادات التمكين | tamkeen clinics أبها",
+        "query": "عيادة التمكين",
         "pages": [
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/",
-            "impressions": 77,
+            "impressions": 87,
             "clicks": 0,
-            "position": 5.0
+            "position": 5.3
           },
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/book/",
-            "impressions": 28,
+            "impressions": 38,
             "clicks": 0,
-            "position": 11.6
+            "position": 7.7
           }
         ],
-        "impressions": 105
+        "impressions": 125
       },
       {
         "query": "عياده تمكين",
         "pages": [
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/",
-            "impressions": 68,
+            "impressions": 72,
             "clicks": 0,
             "position": 4.8
           },
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/book/",
-            "impressions": 33,
+            "impressions": 37,
             "clicks": 0,
             "position": 8.3
           }
         ],
-        "impressions": 101
+        "impressions": 109
       },
       {
         "query": "منصه العمل عن بعد",
         "pages": [
           {
             "url": "https://www.silah.com.sa/",
-            "impressions": 69,
+            "impressions": 77,
             "clicks": 0,
-            "position": 7.2
+            "position": 7.1
           },
           {
             "url": "https://www.silah.com.sa/jobs/",
@@ -12154,133 +12115,67 @@
             "position": 25.4
           }
         ],
-        "impressions": 100
+        "impressions": 108
       },
       {
-        "query": "التسجيل في منصة تمكين الضمان الاجتماعي",
+        "query": "عيادات التمكين | tamkeen clinics أبها",
         "pages": [
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/",
-            "impressions": 68,
+            "impressions": 77,
             "clicks": 0,
-            "position": 9.8
+            "position": 5
           },
           {
-            "url": "https://dhamanclinics.silah.com.sa/",
-            "impressions": 19,
-            "clicks": 1,
-            "position": 9.6
+            "url": "https://dhamanclinics.silah.com.sa/v2/book/",
+            "impressions": 29,
+            "clicks": 0,
+            "position": 11.6
           }
         ],
-        "impressions": 87
-      },
-      {
-        "query": "تمكين الباحة",
-        "pages": [
-          {
-            "url": "https://recruit.silah.com.sa/jobs/Careers/682879000017517014/%D9%85%D8%B3%D8%A7%D8%B9%D8%AF-%D8%A7%D8%AF%D8%A7%D8%B1%D9%8A---%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9/",
-            "impressions": 47,
-            "clicks": 0,
-            "position": 9.6
-          },
-          {
-            "url": "https://dhamanclinics.silah.com.sa/v2/",
-            "impressions": 15,
-            "clicks": 0,
-            "position": 10.1
-          }
-        ],
-        "impressions": 62
-      },
-      {
-        "query": "شركة صاة",
-        "pages": [
-          {
-            "url": "https://www.silah.com.sa/",
-            "impressions": 16,
-            "clicks": 2,
-            "position": 1.7
-          },
-          {
-            "url": "https://www.silah.com.sa/jobs/",
-            "impressions": 16,
-            "clicks": 2,
-            "position": 3.8
-          },
-          {
-            "url": "https://www.silah.com.sa/contact-us/",
-            "impressions": 15,
-            "clicks": 1,
-            "position": 6.4
-          },
-          {
-            "url": "http://www.silah.com.sa/",
-            "impressions": 11,
-            "clicks": 0,
-            "position": 6.2
-          }
-        ],
-        "impressions": 58
+        "impressions": 106
       },
       {
         "query": "وكالة توظيف",
         "pages": [
           {
             "url": "https://www.silah.com.sa/jobs/",
-            "impressions": 43,
+            "impressions": 47,
             "clicks": 0,
-            "position": 8.2
+            "position": 8.1
           },
           {
             "url": "https://www.silah.com.sa/%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86/",
-            "impressions": 14,
+            "impressions": 16,
             "clicks": 0,
-            "position": 57.7
-          }
-        ],
-        "impressions": 57
-      },
-      {
-        "query": "على خطاه توظيف",
-        "pages": [
-          {
-            "url": "https://www.silah.com.sa/jobs/",
-            "impressions": 40,
-            "clicks": 1,
-            "position": 8.4
+            "position": 60.9
           },
           {
             "url": "https://www.silah.com.sa/",
-            "impressions": 14,
+            "impressions": 11,
             "clicks": 0,
-            "position": 8.5
+            "position": 38.5
           }
         ],
-        "impressions": 54
+        "impressions": 74
       },
       {
-        "query": "شركات التوظيف في السعودية",
+        "query": "تمكين الباحة",
         "pages": [
           {
-            "url": "https://www.silah.com.sa/%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86/",
-            "impressions": 29,
+            "url": "https://recruit.silah.com.sa/jobs/Careers/682879000017517014/%D9%85%D8%B3%D8%A7%D8%B9%D8%AF-%D8%A7%D8%AF%D8%A7%D8%B1%D9%8A---%D8%A7%D9%84%D8%A8%D8%A7%D8%AD%D8%A9/",
+            "impressions": 55,
             "clicks": 0,
-            "position": 9.8
+            "position": 9.2
           },
           {
-            "url": "https://www.silah.com.sa/",
-            "impressions": 12,
+            "url": "https://dhamanclinics.silah.com.sa/v2/",
+            "impressions": 14,
             "clicks": 0,
-            "position": 32
-          },
-          {
-            "url": "https://www.silah.com.sa/jobs/",
-            "impressions": 12,
-            "clicks": 0,
-            "position": 10.8
+            "position": 10.1
           }
         ],
-        "impressions": 53
+        "impressions": 69
       },
       {
         "query": "موقع شركة",
@@ -12293,84 +12188,30 @@
           },
           {
             "url": "https://www.silah.com.sa/",
-            "impressions": 11,
+            "impressions": 10,
             "clicks": 0,
-            "position": 18.7
+            "position": 20.2
           }
         ],
-        "impressions": 48
+        "impressions": 47
       },
       {
         "query": "حجز موعد عيادات تمكين",
         "pages": [
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/",
-            "impressions": 23,
-            "clicks": 4,
+            "impressions": 21,
+            "clicks": 5,
             "position": 1.7
           },
           {
             "url": "https://dhamanclinics.silah.com.sa/v2/book/",
-            "impressions": 22,
+            "impressions": 21,
             "clicks": 0,
             "position": 6.0
           }
         ],
-        "impressions": 45
-      },
-      {
-        "query": "اعمال توظيف",
-        "pages": [
-          {
-            "url": "https://www.silah.com.sa/",
-            "impressions": 32,
-            "clicks": 0,
-            "position": 8.0
-          },
-          {
-            "url": "https://www.silah.com.sa/jobs/",
-            "impressions": 10,
-            "clicks": 0,
-            "position": 7.9
-          }
-        ],
         "impressions": 42
-      },
-      {
-        "query": "سلال التقديم",
-        "pages": [
-          {
-            "url": "https://www.silah.com.sa/jobs/",
-            "impressions": 22,
-            "clicks": 0,
-            "position": 12.5
-          },
-          {
-            "url": "https://recruit.silah.com.sa/candidateportal/",
-            "impressions": 17,
-            "clicks": 0,
-            "position": 24.1
-          }
-        ],
-        "impressions": 39
-      },
-      {
-        "query": "أفضل شركات الموارد البشرية",
-        "pages": [
-          {
-            "url": "https://www.silah.com.sa/",
-            "impressions": 22,
-            "clicks": 0,
-            "position": 29.3
-          },
-          {
-            "url": "https://www.silah.com.sa/%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86/",
-            "impressions": 16,
-            "clicks": 0,
-            "position": 73.4
-          }
-        ],
-        "impressions": 38
       },
       {
         "query": "salh",
@@ -12379,25 +12220,139 @@
             "url": "https://www.silah.com.sa/jobs/",
             "impressions": 21,
             "clicks": 0,
-            "position": 5.2
+            "position": 5.3
           },
           {
             "url": "https://www.silah.com.sa/",
-            "impressions": 16,
+            "impressions": 20,
             "clicks": 0,
-            "position": 7.9
+            "position": 7.3
           }
         ],
-        "impressions": 37
+        "impressions": 41
+      },
+      {
+        "query": "شركات التوظيف في السعودية",
+        "pages": [
+          {
+            "url": "https://www.silah.com.sa/%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86/",
+            "impressions": 29,
+            "clicks": 0,
+            "position": 10.4
+          },
+          {
+            "url": "https://www.silah.com.sa/jobs/",
+            "impressions": 12,
+            "clicks": 0,
+            "position": 13.5
+          }
+        ],
+        "impressions": 41
+      },
+      {
+        "query": "سلال التقديم",
+        "pages": [
+          {
+            "url": "https://www.silah.com.sa/jobs/",
+            "impressions": 22,
+            "clicks": 0,
+            "position": 12.6
+          },
+          {
+            "url": "https://recruit.silah.com.sa/candidateportal/",
+            "impressions": 16,
+            "clicks": 0,
+            "position": 24.9
+          }
+        ],
+        "impressions": 38
+      },
+      {
+        "query": "أفضل شركات الموارد البشرية",
+        "pages": [
+          {
+            "url": "https://www.silah.com.sa/",
+            "impressions": 21,
+            "clicks": 0,
+            "position": 29.3
+          },
+          {
+            "url": "https://www.silah.com.sa/%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86/",
+            "impressions": 15,
+            "clicks": 0,
+            "position": 74.1
+          }
+        ],
+        "impressions": 36
+      },
+      {
+        "query": "على خطاه توظيف",
+        "pages": [
+          {
+            "url": "https://www.silah.com.sa/jobs/",
+            "impressions": 22,
+            "clicks": 0,
+            "position": 8.1
+          },
+          {
+            "url": "https://www.silah.com.sa/",
+            "impressions": 14,
+            "clicks": 0,
+            "position": 8.6
+          }
+        ],
+        "impressions": 36
+      },
+      {
+        "query": "شركة صاة",
+        "pages": [
+          {
+            "url": "https://www.silah.com.sa/",
+            "impressions": 12,
+            "clicks": 2,
+            "position": 1.9
+          },
+          {
+            "url": "https://www.silah.com.sa/jobs/",
+            "impressions": 12,
+            "clicks": 1,
+            "position": 4.7
+          },
+          {
+            "url": "https://www.silah.com.sa/contact-us/",
+            "impressions": 11,
+            "clicks": 0,
+            "position": 8.3
+          }
+        ],
+        "impressions": 35
+      },
+      {
+        "query": "الاتصال المباشر",
+        "pages": [
+          {
+            "url": "https://www.silah.com.sa/services/direct-support-service-for-government-and-business/",
+            "impressions": 19,
+            "clicks": 0,
+            "position": 16.7
+          },
+          {
+            "url": "https://www.silah.com.sa/auto-calls/",
+            "impressions": 16,
+            "clicks": 0,
+            "position": 42.4
+          }
+        ],
+        "impressions": 35
       },
       {
         "query": "لشركة",
         "pages": [
           {
             "url": "https://www.silah.com.sa/jobs/",
-            "impressions": 21,
+            "impressions": 22,
             "clicks": 0,
-            "position": 11.7
+            "position": 11.8
           },
           {
             "url": "https://www.silah.com.sa/",
@@ -12406,20 +12361,74 @@
             "position": 24
           }
         ],
-        "impressions": 34
+        "impressions": 35
+      },
+      {
+        "query": "العمل عن",
+        "pages": [
+          {
+            "url": "https://www.silah.com.sa/jobs/",
+            "impressions": 19,
+            "clicks": 0,
+            "position": 10.5
+          },
+          {
+            "url": "https://www.silah.com.sa/",
+            "impressions": 13,
+            "clicks": 0,
+            "position": 4.1
+          }
+        ],
+        "impressions": 32
+      },
+      {
+        "query": "خدمات توظيف",
+        "pages": [
+          {
+            "url": "https://www.silah.com.sa/jobs/",
+            "impressions": 20,
+            "clicks": 0,
+            "position": 8.6
+          },
+          {
+            "url": "https://www.silah.com.sa/",
+            "impressions": 10,
+            "clicks": 0,
+            "position": 7.8
+          }
+        ],
+        "impressions": 30
+      },
+      {
+        "query": "مكاتب التوظيف",
+        "pages": [
+          {
+            "url": "https://www.silah.com.sa/jobs/",
+            "impressions": 15,
+            "clicks": 0,
+            "position": 16.2
+          },
+          {
+            "url": "https://www.silah.com.sa/%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86/",
+            "impressions": 12,
+            "clicks": 0,
+            "position": 37.7
+          }
+        ],
+        "impressions": 27
       }
     ]
   },
-  "mobilePerfMonth": "2026-11",
-  "desktopCheckedAt": "2026-11-29",
+  "mobilePerfMonth": "2026-12",
+  "desktopCheckedAt": "2026-12-01",
   "lighthouseVersion": "13.6.0",
-  "mobilePerfCheckedAt": "2026-11-29",
+  "mobilePerfCheckedAt": "2026-12-01",
   "cruxFormFactor": "PHONE",
   "deviceShare": {
     "phone": 70,
     "desktop": 22,
     "tablet": 8,
-    "asOf": "2026-11-27"
+    "asOf": "2026-11-29"
   },
   "heavyScripts": {
     "mobile": [
@@ -12427,7 +12436,7 @@
         "host": "www.silah.com.sa",
         "file": "n2.min.js",
         "path": "/wp-content/plugins/smart-slider-3/Public/SmartSlider3/Application/Frontend/Assets/dist/n2.min.js",
-        "ms": 195
+        "ms": 327
       }
     ],
     "desktop": [
@@ -12435,64 +12444,64 @@
         "host": "www.silah.com.sa",
         "file": "n2.min.js",
         "path": "/wp-content/plugins/smart-slider-3/Public/SmartSlider3/Application/Frontend/Assets/dist/n2.min.js",
-        "ms": 122
+        "ms": 123
       }
     ],
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-12-01"
   },
   "psiRuns": {
     "mobile": [
-      86,
-      87,
-      89
+      91,
+      76,
+      82
     ],
     "desktop": [
       99,
-      98,
+      99,
       99
     ]
   },
   "cwv": {
     "origin": {
       "PHONE": {
+        "inp": 360,
+        "lcp": 3665,
         "cls": 0.03,
-        "ttfb": 2708,
-        "fcp": 3155,
-        "inp": 370,
-        "lcp": 3684,
+        "ttfb": 2694,
+        "fcp": 3126,
         "pass": false,
-        "asOf": "2026-11-27"
+        "asOf": "2026-11-29"
       },
       "DESKTOP": {
-        "ttfb": 2004,
-        "fcp": 2272,
-        "inp": 77,
+        "inp": 76,
         "cls": 0.06,
-        "lcp": 3251,
+        "fcp": 2234,
+        "lcp": 3192,
+        "ttfb": 1952,
         "pass": false,
-        "asOf": "2026-11-27"
+        "asOf": "2026-11-29"
       }
     },
     "home": {
       "PHONE": {
-        "cls": 0.11,
-        "fcp": 2487,
-        "ttfb": 2097,
-        "inp": 361,
-        "lcp": 3387,
+        "fcp": 2428,
+        "inp": 394,
+        "lcp": 3382,
+        "cls": 0.12,
+        "ttfb": 2099,
         "pass": false,
-        "asOf": "2026-11-27"
+        "asOf": "2026-11-29"
       },
       "DESKTOP": {
-        "ttfb": 1497,
-        "inp": 80,
+        "lcp": 2970,
+        "ttfb": 1409,
+        "fcp": 1727,
+        "inp": 85,
         "cls": 0.06,
-        "fcp": 1798,
-        "lcp": 3093,
         "pass": false,
-        "asOf": "2026-11-27"
+        "asOf": "2026-11-29"
       }
     },
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-12-01"
   }
 }
