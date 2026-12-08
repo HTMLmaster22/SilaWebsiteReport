@@ -228,13 +228,13 @@
     {
       "key": "d_fcp",
       "data": [
-        313
+        308
       ]
     },
     {
       "key": "d_lcp",
       "data": [
-        586
+        575
       ]
     },
     {
@@ -252,7 +252,7 @@
     {
       "key": "d_si",
       "data": [
-        684
+        637
       ]
     }
   ],
@@ -613,7 +613,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 42,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -767,7 +767,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": true,
@@ -889,7 +889,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -1057,7 +1057,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -1184,7 +1184,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -1297,7 +1297,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -1421,7 +1421,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -1526,7 +1526,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -1625,7 +1625,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -1745,7 +1745,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -1876,7 +1876,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -1995,7 +1995,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -2100,7 +2100,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -2231,7 +2231,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -2374,7 +2374,7 @@
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
       "psiCheckedAt": "2026-12-08",
-      "psiFresh": true,
+      "psiFresh": false,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -2517,17 +2517,17 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 91,
-      "unusedCssKb": 118,
+      "mobileScore": 98,
+      "unusedCssKb": 21,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 77,
+      "seoScore": 93,
       "competesWith": null,
       "issues": [
         {
@@ -2547,13 +2547,6 @@
           "severity": "medium",
           "labelAr": "لا يوجد عنوان رئيسي H1",
           "labelEn": "No H1 heading on the page"
-        },
-        {
-          "code": "unused_css_high",
-          "owner": "it",
-          "severity": "medium",
-          "labelAr": "CSS غير مستخدم (118KB)",
-          "labelEn": "High unused CSS (118KB)"
         }
       ]
     },
@@ -2648,17 +2641,17 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 95,
-      "unusedCssKb": 107,
+      "mobileScore": 100,
+      "unusedCssKb": 21,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 3,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 70,
+      "seoScore": 86,
       "competesWith": null,
       "issues": [
         {
@@ -2678,13 +2671,6 @@
           "severity": "medium",
           "labelAr": "لا يوجد عنوان رئيسي H1",
           "labelEn": "No H1 heading on the page"
-        },
-        {
-          "code": "unused_css_high",
-          "owner": "it",
-          "severity": "medium",
-          "labelAr": "CSS غير مستخدم (107KB)",
-          "labelEn": "High unused CSS (107KB)"
         }
       ]
     },
@@ -2812,17 +2798,17 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 98,
+      "mobileScore": 99,
       "unusedCssKb": 23,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 81,
+      "seoScore": 82,
       "competesWith": null,
       "issues": [
         {
@@ -2934,17 +2920,17 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 75,
+      "mobileScore": 78,
       "unusedCssKb": 21,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 77,
+      "seoScore": 78,
       "competesWith": [
         {
           "query": "الاتصال المباشر",
@@ -2977,8 +2963,8 @@
           "code": "mobile_performance_below_target",
           "owner": "it",
           "severity": "medium",
-          "labelAr": "أداء الجوال دون الهدف (75/100)",
-          "labelEn": "Mobile performance below target (75/100)"
+          "labelAr": "أداء الجوال دون الهدف (78/100)",
+          "labelEn": "Mobile performance below target (78/100)"
         },
         {
           "code": "keyword_cannibalization",
@@ -3125,17 +3111,17 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 98,
+      "mobileScore": 99,
       "unusedCssKb": 23,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 80,
+      "seoScore": 81,
       "competesWith": null,
       "issues": [
         {
@@ -3231,17 +3217,17 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 93,
+      "mobileScore": 94,
       "unusedCssKb": 21,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 0,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 78,
+      "seoScore": 79,
       "competesWith": null,
       "issues": [
         {
@@ -3400,13 +3386,13 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 97,
+      "mobileScore": 98,
       "unusedCssKb": 22,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -3552,13 +3538,13 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 91,
+      "mobileScore": 92,
       "unusedCssKb": 20,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -3659,17 +3645,17 @@
           "https://www.silah.com.sa/wp-content/uploads/2020/02/هدف-قصص-نجاح-عن-برنامج-العمل-عن-بعد.mp4/"
         ]
       },
-      "mobileScore": 89,
+      "mobileScore": 92,
       "unusedCssKb": 24,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 83,
+      "seoScore": 84,
       "competesWith": null,
       "issues": [
         {
@@ -3689,13 +3675,6 @@
           "severity": "medium",
           "labelAr": "لا يوجد عنوان رئيسي H1",
           "labelEn": "No H1 heading on the page"
-        },
-        {
-          "code": "mobile_performance_below_target",
-          "owner": "it",
-          "severity": "medium",
-          "labelAr": "أداء الجوال دون الهدف (89/100)",
-          "labelEn": "Mobile performance below target (89/100)"
         }
       ]
     },
@@ -3827,17 +3806,17 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 74,
+      "mobileScore": 77,
       "unusedCssKb": 23,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 77,
+      "seoScore": 78,
       "competesWith": null,
       "issues": [
         {
@@ -3862,8 +3841,8 @@
           "code": "mobile_performance_below_target",
           "owner": "it",
           "severity": "medium",
-          "labelAr": "أداء الجوال دون الهدف (74/100)",
-          "labelEn": "Mobile performance below target (74/100)"
+          "labelAr": "أداء الجوال دون الهدف (77/100)",
+          "labelEn": "Mobile performance below target (77/100)"
         }
       ]
     },
@@ -3900,17 +3879,17 @@
         "h1Count": 2,
         "internalLinks": []
       },
-      "mobileScore": 81,
+      "mobileScore": 76,
       "unusedCssKb": 16,
       "unusedJsKb": 505,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 16,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 40,
+      "seoScore": 39,
       "competesWith": null,
       "issues": [
         {
@@ -3967,8 +3946,8 @@
           "code": "mobile_performance_below_target",
           "owner": "it",
           "severity": "medium",
-          "labelAr": "أداء الجوال دون الهدف (81/100)",
-          "labelEn": "Mobile performance below target (81/100)"
+          "labelAr": "أداء الجوال دون الهدف (76/100)",
+          "labelEn": "Mobile performance below target (76/100)"
         },
         {
           "code": "unused_js_high",
@@ -4063,17 +4042,17 @@
           "https://www.silah.com.sa/wp-content/uploads/2025/09/فيديو-مشاركة-صلة-في-معرض-إدارة-المرافق-SFMA-2025.mp4/"
         ]
       },
-      "mobileScore": 87,
+      "mobileScore": 95,
       "unusedCssKb": 25,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 75,
+      "seoScore": 77,
       "competesWith": null,
       "issues": [
         {
@@ -4104,13 +4083,6 @@
           "severity": "medium",
           "labelAr": "لا يوجد عنوان رئيسي H1",
           "labelEn": "No H1 heading on the page"
-        },
-        {
-          "code": "mobile_performance_below_target",
-          "owner": "it",
-          "severity": "medium",
-          "labelAr": "أداء الجوال دون الهدف (87/100)",
-          "labelEn": "Mobile performance below target (87/100)"
         }
       ]
     },
@@ -4197,17 +4169,17 @@
           "https://www.silah.com.sa/wp-content/uploads/2026/05/VAT_Certificate.pdf/"
         ]
       },
-      "mobileScore": 94,
-      "unusedCssKb": 107,
+      "mobileScore": 100,
+      "unusedCssKb": 21,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
-      "seoScore": 64,
+      "seoScore": 80,
       "competesWith": null,
       "issues": [
         {
@@ -4234,13 +4206,6 @@
           "severity": "medium",
           "labelAr": "لا يوجد عنوان رئيسي H1",
           "labelEn": "No H1 heading on the page"
-        },
-        {
-          "code": "unused_css_high",
-          "owner": "it",
-          "severity": "medium",
-          "labelAr": "CSS غير مستخدم (107KB)",
-          "labelEn": "High unused CSS (107KB)"
         }
       ]
     },
@@ -4387,13 +4352,13 @@
           "https://www.silah.com.sa/who-our-clients/"
         ]
       },
-      "mobileScore": 94,
+      "mobileScore": 95,
       "unusedCssKb": 22,
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 40,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -4530,8 +4495,8 @@
       "unusedJsKb": 0,
       "seoIssues": [],
       "psiCheckedMonth": "2026-12",
-      "psiCheckedAt": null,
-      "psiFresh": false,
+      "psiCheckedAt": "2026-12-08",
+      "psiFresh": true,
       "inboundInternalLinks": 1,
       "duplicateTitleWith": null,
       "excludedFromScore": false,
@@ -6656,7 +6621,7 @@
   "a11yScoreMobile": 100,
   "a11yScoreDesktop": 93,
   "lighthouseScoresCheckedMonth": "2026-12",
-  "pageHealthScore": 77,
+  "pageHealthScore": 78,
   "pageHealthScoreCheckedMonth": "2026-12",
   "aiSearchReadiness": {
     "crawlers": [
@@ -6715,7 +6680,7 @@
   "aiSearchReadinessCheckedMonth": "2026-12",
   "keywordsSource": "gsc",
   "keywordsCheckedMonth": "2026-12",
-  "lastRefreshedAt": "2026-12-08T07:56:14.486313+00:00",
+  "lastRefreshedAt": "2026-12-08T11:55:30.511322+00:00",
   "scanCoverage": {
     "source": "sitemap",
     "totalPages": 44,
@@ -6730,16 +6695,16 @@
   },
   "issueSummary": {
     "byOwner": {
-      "it": 32,
+      "it": 27,
       "marketing": 63,
       "shared": 43
     },
     "bySeverity": {
       "high": 15,
-      "medium": 111,
+      "medium": 106,
       "low": 12
     },
-    "totalIssues": 138,
+    "totalIssues": 133,
     "orphanDetectionSkipped": false
   },
   "pageHealthHistory": {
@@ -8807,26 +8772,26 @@
       {
         "id": "services-and-solutions",
         "nameAr": "الخدمات والحلول",
-        "seoScore": 77,
-        "mobileScore": 91,
+        "seoScore": 93,
+        "mobileScore": 98,
         "altIssueCount": 4,
         "schemaOk": true,
-        "issueCount": 3
+        "issueCount": 2
       },
       {
         "id": "talk-to-us-now",
         "nameAr": "تحدث إلينا الآن",
-        "seoScore": 70,
-        "mobileScore": 95,
+        "seoScore": 86,
+        "mobileScore": 100,
         "altIssueCount": 5,
         "schemaOk": true,
-        "issueCount": 3
+        "issueCount": 2
       },
       {
         "id": "customer-service-bot",
         "nameAr": "بوت خدمة العملاء ... أعلى مستويات الرضى",
-        "seoScore": 81,
-        "mobileScore": 98,
+        "seoScore": 82,
+        "mobileScore": 99,
         "altIssueCount": 12,
         "schemaOk": true,
         "issueCount": 2
@@ -8834,8 +8799,8 @@
       {
         "id": "auto-calls",
         "nameAr": "Broadcast - المكالمات الآلية",
-        "seoScore": 77,
-        "mobileScore": 75,
+        "seoScore": 78,
+        "mobileScore": 78,
         "altIssueCount": 5,
         "schemaOk": true,
         "issueCount": 4
@@ -8843,8 +8808,8 @@
       {
         "id": "silah-system-for-productivity-monitoring",
         "nameAr": "نظام صلة لقياس الإنتاجية",
-        "seoScore": 80,
-        "mobileScore": 98,
+        "seoScore": 81,
+        "mobileScore": 99,
         "altIssueCount": 12,
         "schemaOk": true,
         "issueCount": 2
@@ -8852,8 +8817,8 @@
       {
         "id": "telework-success",
         "nameAr": "طبيعة الوظائف التي يمكن القيام بها عن بعد",
-        "seoScore": 78,
-        "mobileScore": 93,
+        "seoScore": 79,
+        "mobileScore": 94,
         "altIssueCount": 2,
         "schemaOk": true,
         "issueCount": 3
@@ -8862,7 +8827,7 @@
         "id": "about-us",
         "nameAr": "حول صلة",
         "seoScore": 81,
-        "mobileScore": 97,
+        "mobileScore": 98,
         "altIssueCount": 13,
         "schemaOk": true,
         "issueCount": 3
@@ -8871,7 +8836,7 @@
         "id": "researches-and-studies-unit",
         "nameAr": "وحدة الأبحاث والدراسات",
         "seoScore": 82,
-        "mobileScore": 91,
+        "mobileScore": 92,
         "altIssueCount": 9,
         "schemaOk": true,
         "issueCount": 2
@@ -8879,17 +8844,17 @@
       {
         "id": "customer-review",
         "nameAr": "ما رأي عملائنا بنا؟",
-        "seoScore": 83,
-        "mobileScore": 89,
+        "seoScore": 84,
+        "mobileScore": 92,
         "altIssueCount": 2,
         "schemaOk": true,
-        "issueCount": 3
+        "issueCount": 2
       },
       {
         "id": "building-and-operating-business-centers",
         "nameAr": "بناء وتشغيل مراكز الأعمال",
-        "seoScore": 77,
-        "mobileScore": 74,
+        "seoScore": 78,
+        "mobileScore": 77,
         "altIssueCount": 13,
         "schemaOk": true,
         "issueCount": 3
@@ -8897,8 +8862,8 @@
       {
         "id": "whatsapp",
         "nameAr": "WhatsApp",
-        "seoScore": 40,
-        "mobileScore": 81,
+        "seoScore": 39,
+        "mobileScore": 76,
         "altIssueCount": 1,
         "schemaOk": false,
         "issueCount": 8
@@ -8906,26 +8871,26 @@
       {
         "id": "video-library",
         "nameAr": "مكتبة الفيديو",
-        "seoScore": 75,
-        "mobileScore": 87,
+        "seoScore": 77,
+        "mobileScore": 95,
         "altIssueCount": 2,
         "schemaOk": true,
-        "issueCount": 4
+        "issueCount": 3
       },
       {
         "id": "%d8%b6%d8%b1%d9%8a%d8%a8%d8%a9-%d8%a7%d9%84%d9%82%d9%8a%d9%85%d8%a9-%d8%a7%d9%84%d9%85%d8%b6%d8%a7%d9%81%d8%a9",
         "nameAr": "ضريبة القيمة المضافة",
-        "seoScore": 64,
-        "mobileScore": 94,
+        "seoScore": 80,
+        "mobileScore": 100,
         "altIssueCount": 4,
         "schemaOk": true,
-        "issueCount": 4
+        "issueCount": 3
       },
       {
         "id": "technology-recruitment-solutions",
         "nameAr": "Technology Recruitment Solutions",
         "seoScore": 79,
-        "mobileScore": 94,
+        "mobileScore": 95,
         "altIssueCount": 16,
         "schemaOk": true,
         "issueCount": 3
@@ -9069,7 +9034,7 @@
   },
   "indexCleanup": {
     "checkedAt": "2026-12-08",
-    "generatedAt": "2026-12-08T07:52:42+00:00",
+    "generatedAt": "2026-12-08T11:51:07+00:00",
     "source": "wordpress+live",
     "total": 142,
     "byStatus": {
@@ -13193,7 +13158,7 @@
         "host": "www.silah.com.sa",
         "file": "n2.min.js",
         "path": "/wp-content/plugins/smart-slider-3/Public/SmartSlider3/Application/Frontend/Assets/dist/n2.min.js",
-        "ms": 133
+        "ms": 127
       }
     ],
     "desktop": [
@@ -13201,7 +13166,7 @@
         "host": "www.silah.com.sa",
         "file": "n2.min.js",
         "path": "/wp-content/plugins/smart-slider-3/Public/SmartSlider3/Application/Frontend/Assets/dist/n2.min.js",
-        "ms": 120
+        "ms": 124
       }
     ],
     "checkedAt": "2026-12-08"
@@ -13225,20 +13190,20 @@
     },
     "home": {
       "PHONE": {
-        "lcp": 2771,
         "cls": 0.11,
         "ttfb": 1531,
         "fcp": 2017,
         "inp": 428,
+        "lcp": 2771,
         "pass": false,
         "asOf": "2026-12-06"
       },
       "DESKTOP": {
-        "inp": 94,
         "cls": 0.06,
         "ttfb": 959,
         "fcp": 1343,
         "lcp": 2524,
+        "inp": 94,
         "pass": false,
         "asOf": "2026-12-06"
       }
@@ -13270,7 +13235,7 @@
     "lazyImages": 21,
     "wpRocketActive": true,
     "sucuriCache": "HIT",
-    "cachedAt": "2026-12-08T06:23Z",
+    "cachedAt": "2026-12-08T08:35Z",
     "problems": []
   },
   "sslStatus": {
@@ -13286,7 +13251,7 @@
         "host": "tts.silah.com.sa",
         "status": "ok",
         "expires": "2027-01-11",
-        "daysLeft": 34
+        "daysLeft": 33
       },
       {
         "host": "silah-tts.com",
