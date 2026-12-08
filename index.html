@@ -645,6 +645,20 @@
   .verdict-home bdi, .kpi-src bdi{ white-space:nowrap; }
   .dash-note{ display:flex; gap:10px; align-items:flex-start; margin:0 0 16px; padding:12px 16px; border-radius:12px; border:1px solid var(--hair); border-inline-start:4px solid var(--teal, #12444f); background:var(--paper-card); font-size:13.5px; line-height:1.8; color:var(--ink); }
   .dash-note[hidden]{ display:none; }
+  .watch-grid{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:16px; }
+  .watch-grid[hidden]{ display:none; }
+  .watch-card{ background:var(--paper-card); border:1px solid var(--hair); border-radius:14px; padding:16px; min-width:0; border-inline-start:4px solid var(--hair); }
+  .watch-card.ok{ border-inline-start-color:#1f8a4c; } .watch-card.warn{ border-inline-start-color:#c0392b; }
+  .watch-card h3{ font-size:14px; font-weight:800; margin:0 0 8px; }
+  .watch-status{ font-size:13.5px; font-weight:700; margin:0 0 8px; }
+  .watch-card.ok .watch-status{ color:#1f8a4c; } .watch-card.warn .watch-status{ color:#c0392b; }
+  .watch-list{ list-style:none; margin:0; padding:0; font-size:12.5px; line-height:1.9; }
+  .watch-list li{ display:flex; justify-content:space-between; gap:10px; border-top:1px dashed var(--hair); padding:2px 0; }
+  .watch-list li:first-child{ border-top:0; }
+  .watch-list .w-ok{ color:#1f8a4c; font-weight:700; } .watch-list .w-bad{ color:#c0392b; font-weight:700; } .watch-list .w-muted{ color:var(--ink-soft); }
+  .watch-list .w-event{ display:block; }
+  .watch-src{ font-size:11.5px; color:var(--ink-soft); margin:8px 0 0; line-height:1.6; }
+  .psi-when{ display:block; font-size:11px; color:var(--ink-soft); font-weight:400; margin-top:2px; }
   .dash-note svg{ flex:none; width:18px; height:18px; margin-top:4px; }
   .dash-note bdi{ white-space:nowrap; }
 
@@ -668,6 +682,7 @@
   @media(max-width:820px){
     .dash-verdicts{ grid-template-columns:1fr; }
     .dash-kpis{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .watch-grid{ grid-template-columns:1fr; }
     .wrap{ padding:0 16px; }
     /* wide tables scroll inside themselves instead of the whole page
        (the page-health table was ~440px wide on a 390px phone) */
@@ -725,6 +740,7 @@
     <p class="dash-note" id="dashNote" hidden></p>
     <div class="dash-kpis" id="dashKpis"></div>
     <p class="dash-fresh" id="dashFresh"></p>
+    <div class="watch-grid" id="siteWatch" hidden></div>
   </div>
 </section>
 
@@ -2256,7 +2272,14 @@
       }
 
       const cssCell = (p.unusedCssKb === null || p.unusedCssKb === undefined) ? `<span class="cell-dash">—</span>` : `<span class="cell-num num">${p.unusedCssKb} KB</span>`;
-      const scoreCell = (p.mobileScore === null || p.mobileScore === undefined) ? `<span class="cell-dash">—</span>` : `<span class="cell-num num">${p.mobileScore}</span>`;
+      // Dec 2026: only part of the pages is re-measured each run; the rest
+      // carry their last score. Say when, so an old score isn't read as today's.
+      let psiWhen = "";
+      if(p.psiFresh === false){
+        const ms = typeof parseDay === "function" ? parseDay(p.psiCheckedAt) : null;
+        psiWhen = `<span class="psi-when">${ms!==null && typeof dayLabel === "function" ? d.psiMeasuredOn.replace("{date}", dayLabel(ms)) : d.psiMeasuredEarlier}</span>`;
+      }
+      const scoreCell = (p.mobileScore === null || p.mobileScore === undefined) ? `<span class="cell-dash">—</span>` : `<span class="cell-num num">${p.mobileScore}</span>${psiWhen}`;
 
       return `<tr>
         <td><a class="row-page-link" href="${safeHref(p.url)}" target="_blank" rel="noopener noreferrer"><strong>${label}</strong></a>${excludedTag}</td>
@@ -3438,6 +3461,15 @@
     fixNote:"طُبّقت تحسينات السرعة بتاريخ {fix}. تقييم جوجل متوسط آخر 28 يوماً: البيانات الحالية حتى {asof} وتغطي {n} من 28 يوماً بعد التحسينات، ويظهر أثرها كاملاً بحلول {full} تقريباً.",
     fixNote0:"طُبّقت تحسينات السرعة بتاريخ {fix}. تقييم جوجل متوسط آخر 28 يوماً: البيانات الحالية حتى {asof} ولا تشمل أي يوم بعد التحسينات حتى الآن، ويظهر أثرها كاملاً بحلول {full} تقريباً.",
     dashFresh:"كيف تقرأ هذه الأرقام: مؤشرات الأداء اختبار معملي يتغيّر فور أي تحسين، أما تقييم جوجل وبيانات الزوّار الحقيقيين فهي متوسط آخر 28 يوماً، لذلك تتحسّن تدريجياً خلال الأسابيع التالية لأي تحسين.",
+    dvSubHome:"تقييم جوجل الرسمي (Core Web Vitals) · الصفحة الرئيسية · زوّار حقيقيون، آخر 28 يوماً — بيانات الموقع كامل غير كافية لدى جوجل حالياً",
+    kpiStale:"آخر قراءة متاحة من جوجل: {date}",
+    psiMeasuredOn:"قيس {date}", psiMeasuredEarlier:"قياس سابق",
+    wOptTitle:"إعدادات تسريع الموقع", wOptOk:"مفعّلة وتعمل على الصفحة الرئيسية", wOptWarn:"يوجد خلل في إعدادات التسريع", wOptUnknown:"تعذّر الفحص في هذا التحديث",
+    wOptDelayed:"سكربتات مؤجَّلة", wOptRucss:"حذف CSS غير المستخدم", wOptLazy:"صور بتحميل كسول", wOptCached:"تاريخ النسخة المخزّنة", wOptYes:"مفعّل", wOptNo:"غير مفعّل",
+    wOptProblems:{ wpRocket:"إضافة التسريع غير ظاهرة في الصفحة", delayJs:"تأجيل السكربتات متوقف", rucss:"حذف CSS غير المستخدم متوقف" },
+    wSslTitle:"شهادات الأمان (SSL)", wSslOk:"كل الشهادات صالحة", wSslWarn:"شهادة تحتاج متابعة", wSslUntil:"حتى {date}", wSslDays:"تنتهي خلال {n} يوم", wSslInvalid:"منتهية أو غير صالحة", wSslUnknown:"تعذّر الفحص",
+    wLogTitle:"سجل التغييرات واختبار جوجل", wLogLab:"اختبار جوجل: جوال {m} · مكتب {d}",
+    wChecked:"آخر فحص: {date}",
   });
   Object.assign(dict.en, {
     tabSpeed:"Speed", tabHealth:"Page health", tabSeo:"Search (SEO)", tabIndex:"Index cleanup", tabAi:"AI search", tabPrio:"Priorities",
@@ -3453,6 +3485,15 @@
     fixNote:"Speed improvements were applied on {fix}. Google's assessment is a 28-day average: the current data runs to {asof} and covers {n} of 28 days after the improvements, so the full effect shows by about {full}.",
     fixNote0:"Speed improvements were applied on {fix}. Google's assessment is a 28-day average: the current data runs to {asof} and does not include any day after the improvements yet. The full effect shows by about {full}.",
     dashFresh:"How to read these numbers: the performance scores are lab tests and change as soon as something is improved; Google's assessment and the real-visitor numbers are a 28-day average, so they catch up gradually over the following weeks.",
+    dvSubHome:"Google's official Core Web Vitals assessment · homepage · real visitors, last 28 days — Google has too little whole-site data right now",
+    kpiStale:"Last reading Google has: {date}",
+    psiMeasuredOn:"measured {date}", psiMeasuredEarlier:"earlier measurement",
+    wOptTitle:"Site speed settings", wOptOk:"Active and working on the homepage", wOptWarn:"Speed settings have a problem", wOptUnknown:"Could not check on this refresh",
+    wOptDelayed:"Delayed scripts", wOptRucss:"Remove unused CSS", wOptLazy:"Lazy-loaded images", wOptCached:"Cached copy built", wOptYes:"on", wOptNo:"off",
+    wOptProblems:{ wpRocket:"Speed plugin not detected on the page", delayJs:"Script delay is off", rucss:"Remove unused CSS is off" },
+    wSslTitle:"Security certificates (SSL)", wSslOk:"All certificates valid", wSslWarn:"A certificate needs attention", wSslUntil:"until {date}", wSslDays:"expires in {n} days", wSslInvalid:"expired or invalid", wSslUnknown:"could not check",
+    wLogTitle:"Change log & Google lab test", wLogLab:"Google lab test: mobile {m} · desktop {d}",
+    wChecked:"Last checked: {date}",
   });
 
   const CWV_LIMITS = { lcp:[2500,4000], inp:[200,500], cls:[0.10,0.25] };
@@ -3478,7 +3519,15 @@
   // Date the speed fixes went live (firewall page caching + chat widget delay).
   // Drives the note under Google's verdict; the note hides itself once the
   // 28-day window is entirely after this date.
-  const SPEED_FIXES_APPLIED = "2026-11-08";
+  const SPEED_FIXES_APPLIED = "2026-12-08";
+  // Dec 2026: dated site changes shown in the dashboard's change log, so a
+  // dip or a jump in the numbers can be read against what actually happened.
+  // Add a line here whenever something affecting speed or the site changes.
+  const SITE_EVENTS = [
+    { date:"2026-11-08", ar:"تفعيل التخزين المؤقت في جدار الحماية وتأجيل تحميل ودجت المحادثة", en:"Firewall page caching enabled and chat widget delayed" },
+    { date:"2026-12-02", ar:"نقل الموقع من بيئة التجربة — أُعيد ضبط إعدادات التسريع بالخطأ", en:"Site moved from staging — speed settings were reset by mistake" },
+    { date:"2026-12-08", ar:"استعادة إعدادات التسريع وتفريغ ذاكرة جدار الحماية (Sucuri)", en:"Speed settings restored and firewall (Sucuri) cache cleared" },
+  ];
   const dayMs = 86400000;
   function parseDay(s){ const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s||""); return m ? Date.UTC(+m[1], +m[2]-1, +m[3]) : null; }
   function dayLabel(ms){ const t = new Date(ms); return `<bdi>${t.getUTCDate()} ${dict[currentLang].calendarMonths[t.getUTCMonth()]} ${t.getUTCFullYear()}</bdi>`; }
@@ -3489,6 +3538,12 @@
     let site = cwv && cwv.origin ? cwv.origin[ff] : undefined;
     if(site===undefined && isPhone) site = fallbackMobileCwv();
     const home = cwv && cwv.home ? cwv.home[ff] : undefined;
+    // Dec 2026: Google sometimes has too little whole-site traffic for a
+    // verdict while it still has one for the homepage. Show the homepage's
+    // verdict as the headline then (clearly labelled), instead of a bare
+    // "not enough data" sitting above real numbers.
+    const useHome = site===null && !!home;
+    if(useHome) site = home;
     const ar = currentLang==="ar";
     let cls = "nodata", status = d.dvNoData, icon = "";
     if(site===undefined){ status = d.dvPending; }
@@ -3501,7 +3556,7 @@
       if(site.cls!==undefined) chips.push(`<li class="${cwvClass("cls",site.cls)}">CLS <span class="num">${Number(site.cls).toFixed(2)}</span></li>`);
     }
     let homeLine = "";
-    if(home!==undefined){
+    if(home!==undefined && !useHome){
       const hs = home===null ? `<strong>${d.dvHomeNoData}</strong>` : (home.pass===true ? `<strong class="pass">${d.dvHomePass}</strong>` : (home.pass===false ? `<strong class="fail">${d.dvHomeFail}</strong>` : `<strong>${d.dvHomeNoData}</strong>`));
       const hv = home && home.lcp!==undefined ? ` · <bdi>LCP <span class="num">${(home.lcp/1000).toFixed(1)}${ar?" ث":"s"}</span></bdi>` + (home.inp!==undefined?` · <bdi>INP <span class="num">${home.inp}${ar?" م.ث":"ms"}</span></bdi>`:"") + (home.cls!==undefined?` · <bdi>CLS <span class="num">${Number(home.cls).toFixed(2)}</span></bdi>`:"") : "";
       homeLine = `<p class="verdict-home">${d.dvHome} ${hs}${hv}</p>`;
@@ -3509,7 +3564,7 @@
     return `<article class="verdict ${cls}">
       <div class="verdict-top"><span class="verdict-device">${isPhone?ICON_PHONE:ICON_DESK}${isPhone?d.dvMobile:d.dvDesktop}</span></div>
       <p class="verdict-status">${icon}<span>${status}</span></p>
-      <p class="verdict-sub">${d.dvSubSite}</p>
+      <p class="verdict-sub">${useHome ? d.dvSubHome : d.dvSubSite}</p>
       ${chips.length?`<ul class="verdict-metrics">${chips.join("")}</ul>`:""}
       ${homeLine}
     </article>`;
@@ -3528,7 +3583,8 @@
     const nEl = document.getElementById("dashNote");
     if(nEl){
       const cw = window.__cwv, fix = parseDay(SPEED_FIXES_APPLIED);
-      const sites = cw && cw.origin ? [cw.origin.PHONE, cw.origin.DESKTOP].filter(Boolean) : [];
+      let sites = cw && cw.origin ? [cw.origin.PHONE, cw.origin.DESKTOP].filter(Boolean) : [];
+      if(!sites.length && cw && cw.home) sites = [cw.home.PHONE, cw.home.DESKTOP].filter(Boolean);
       const asOf = sites.map(x=>parseDay(x.asOf)).filter(x=>x!==null).sort((a,b)=>b-a)[0];
       const failing = sites.some(x=>x.pass===false);
       const covered = (asOf===undefined || fix===null) ? null : Math.max(0, Math.min(28, Math.round((asOf - fix)/dayMs)));
@@ -3547,6 +3603,16 @@
     const ttfb = ttfbM && ttfbM.data.length ? ttfbM.data[ttfbM.data.length-1] : null;
     const fieldSrc = window.__cruxFormFactor === "PHONE" ? d.kpiSrcField : d.kpiSrcField.replace(ar?"الجوال":"mobile", ar?"كل الأجهزة":"all devices");
     const sUnit = ar ? "ث" : "s";
+    // Dec 2026: when Google's newest week has no value for a metric, the chart
+    // repeats the last real one — say how old it is instead of implying "now".
+    const fieldSrcFor = (key)=>{
+      const fr = window.__cruxFreshness;
+      const last = fr && fr.lastReal ? fr.lastReal[key] : null;
+      if(last && fr.latestPeriodEnd && last < fr.latestPeriodEnd && parseDay(last)!==null){
+        return fieldSrc + " · <strong>" + d.kpiStale.replace("{date}", dayLabel(parseDay(last))) + "</strong>";
+      }
+      return fieldSrc;
+    };
     const why = (dev, score)=>{
       const it = score < 90 ? heaviestScript(dev) : null;
       if(!it) return "";
@@ -3559,13 +3625,69 @@
         row:`<span class="kpi-delta ${delta>=0?"up":"down"}">${delta>=0?"▲ +":"▼ "}${delta} ${d.kpiVsLast}</span>`, src:labSrc(runs.mobile), why:why("mobile", mobilePerfNow) },
       { label:d.kpiDesktop, cls:lhClass(desktopPerfScore), value:`${desktopPerfScore}<small>/100</small>`, row:"", src:labSrc(runs.desktop), why:why("desktop", desktopPerfScore) },
       { label:d.kpiLcp, cls:lcp===null?"":classify(lcp, lcpM.good, lcpM.ni), value:lcp===null?"—":`${(lcp/1000).toFixed(1)}<small>${sUnit}</small>`,
-        row:`<span class="kpi-src" style="margin:0">${d.kpiTarget}: ${atMost("2.5 "+sUnit)}</span>`, src:fieldSrc },
+        row:`<span class="kpi-src" style="margin:0">${d.kpiTarget}: ${atMost("2.5 "+sUnit)}</span>`, src:fieldSrcFor("lcp") },
       { label:d.kpiTtfb, cls:ttfb===null?"":classify(ttfb, ttfbM.good, ttfbM.ni), value:ttfb===null?"—":`${(ttfb/1000).toFixed(1)}<small>${sUnit}</small>`,
-        row:`<span class="kpi-src" style="margin:0">${d.kpiTarget}: ${atMost("0.8 "+sUnit)}</span>`, src:fieldSrc },
+        row:`<span class="kpi-src" style="margin:0">${d.kpiTarget}: ${atMost("0.8 "+sUnit)}</span>`, src:fieldSrcFor("ttfb") },
     ];
     kEl.innerHTML = kpis.map(k=>`<div class="kpi ${k.cls}"><p class="kpi-label">${k.label}</p><div class="kpi-value num">${k.value}</div>${k.row?`<div class="kpi-row">${k.row}</div>`:""}${k.why||""}<p class="kpi-src">${k.src}</p></div>`).join("");
 
     if(fEl) fEl.textContent = d.dashFresh;
+    renderSiteWatch();
+  }
+
+  /* Site watch (Dec 2026): live speed-settings check, SSL certificates, and a
+     dated log of site changes next to each day's Google lab score. Data comes
+     from data.json (siteOptimization, sslStatus, labHistory) plus SITE_EVENTS. */
+  function renderSiteWatch(){
+    const el = document.getElementById("siteWatch"); if(!el) return;
+    const d = dict[currentLang], ar = currentLang==="ar";
+    const when = (s)=>{ const ms = parseDay(String(s||"").slice(0,10)); return ms===null ? "" : dayLabel(ms); };
+    const cards = [];
+
+    const o = window.__siteOptimization;
+    if(o){
+      let cls = "", status = d.wOptUnknown, rows = "";
+      if(o.status==="ok"){ cls = "ok"; status = d.wOptOk; }
+      else if(o.status==="warn"){ cls = "warn"; status = d.wOptWarn; }
+      if(o.status==="ok" || o.status==="warn"){
+        const yn = (v)=> v ? `<span class="w-ok">${d.wOptYes}</span>` : `<span class="w-bad">${d.wOptNo}</span>`;
+        rows += `<li><span>${d.wOptDelayed}</span><span class="${o.delayedScripts>0?"w-ok":"w-bad"} num">${o.delayedScripts||0}</span></li>`;
+        rows += `<li><span>${d.wOptRucss}</span>${yn(o.removeUnusedCss)}</li>`;
+        rows += `<li><span>${d.wOptLazy}</span><span class="num">${o.lazyImages||0}</span></li>`;
+        if(o.cachedAt) rows += `<li><span>${d.wOptCached}</span><span class="w-muted">${when(o.cachedAt)}</span></li>`;
+        (o.problems||[]).forEach(p=>{ const t = d.wOptProblems[p]; if(t) rows += `<li><span class="w-bad">${t}</span></li>`; });
+      }
+      cards.push(`<div class="watch-card ${cls}"><h3>${d.wOptTitle}</h3><p class="watch-status">${status}</p>${rows?`<ul class="watch-list">${rows}</ul>`:""}${o.checkedAt?`<p class="watch-src">${d.wChecked.replace("{date}", when(o.checkedAt))}</p>`:""}</div>`);
+    }
+
+    const ssl = window.__sslStatus;
+    if(ssl && Array.isArray(ssl.hosts) && ssl.hosts.length){
+      const bad = ssl.hosts.some(h=>h.status==="warn" || h.status==="invalid");
+      const rows = ssl.hosts.map(h=>{
+        let v;
+        if(h.status==="ok") v = `<span class="w-ok">${d.wSslUntil.replace("{date}", when(h.expires))}</span>`;
+        else if(h.status==="warn") v = `<span class="w-bad">${d.wSslDays.replace("{n}", `<bdi>${h.daysLeft}</bdi>`)}</span>`;
+        else if(h.status==="invalid") v = `<span class="w-bad">${d.wSslInvalid}</span>`;
+        else v = `<span class="w-muted">${d.wSslUnknown}</span>`;
+        return `<li><bdi dir="ltr">${escapeHtml(h.host)}</bdi>${v}</li>`;
+      }).join("");
+      cards.push(`<div class="watch-card ${bad?"warn":"ok"}"><h3>${d.wSslTitle}</h3><p class="watch-status">${bad?d.wSslWarn:d.wSslOk}</p><ul class="watch-list">${rows}</ul>${ssl.checkedAt?`<p class="watch-src">${d.wChecked.replace("{date}", when(ssl.checkedAt))}</p>`:""}</div>`);
+    }
+
+    const log = [];
+    SITE_EVENTS.forEach(e=>log.push({ date:e.date, html:`<span class="w-event">${escapeHtml(ar?e.ar:e.en)}</span>` }));
+    (window.__labHistory||[]).forEach(h=>{
+      if(!h || !h.date) return;
+      log.push({ date:h.date, html:`<span class="w-muted">${d.wLogLab.replace("{m}", `<bdi class="num">${h.mobile ?? "—"}</bdi>`).replace("{d}", `<bdi class="num">${h.desktop ?? "—"}</bdi>`)}</span>` });
+    });
+    log.sort((a,b)=> a.date<b.date ? 1 : (a.date>b.date ? -1 : 0));
+    if(log.length){
+      const rows = log.slice(0, 10).map(r=>`<li><span>${r.html}</span><span class="w-muted" style="white-space:nowrap">${when(r.date)}</span></li>`).join("");
+      cards.push(`<div class="watch-card"><h3>${d.wLogTitle}</h3><ul class="watch-list">${rows}</ul></div>`);
+    }
+
+    el.innerHTML = cards.join("");
+    el.hidden = cards.length === 0;
   }
 
   /* Tabs: state lives in the URL (#tab-seo) so a link can open a tab,
@@ -4039,6 +4161,10 @@
         window.__cwv = D.cwv || null;
         window.__psiRuns = D.psiRuns || null;
         window.__mobilePerfCheckedAt = D.mobilePerfCheckedAt || null;
+        window.__cruxFreshness = D.cruxFreshness || null;
+        window.__siteOptimization = D.siteOptimization || null;
+        window.__sslStatus = D.sslStatus || null;
+        window.__labHistory = Array.isArray(D.labHistory) ? D.labHistory : null;
         // Homepage row = the same test run as the headline cards.
         { const hp = pageRegistry.find(x=>x.id==="home");
           if(hp){ hp.monthly[REPORT_MONTH] = { mobile: mobilePerfNow, desktop: desktopPerfScore }; } }

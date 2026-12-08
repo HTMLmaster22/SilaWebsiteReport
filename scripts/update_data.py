@@ -587,6 +587,11 @@ def http_json(url, payload=None, extra_headers=None, timeout=120):
         return json.loads(r.read().decode())
 
 
+# Filled by fetch_crux_history(): period end dates and, per metric, the last
+# period that had a real (not forward-filled) value. See main().
+CRUX_META = {}
+
+
 def fetch_crux_history(form_factor=None):
     """Return (months:[(y,m)], series:{key:[p75,...]}) from the CrUX History API.
 
@@ -628,6 +633,17 @@ def fetch_crux_history(form_factor=None):
     periods = record["collectionPeriods"]
     months = [(p["lastDate"]["year"], p["lastDate"]["month"]) for p in periods]
 
+    # Dec 2026: remember which period each metric last had a REAL value in,
+    # before the forward-fill below hides the gap. When Google has too little
+    # traffic for the newest 28-day window, the chart repeats the last known
+    # number — the report must say how old that number is, not present it as
+    # current (8 Dec 2026: TTFB/LCP looked "current" but were a week old).
+    period_ends = [f"{p['lastDate']['year']:04d}-{p['lastDate']['month']:02d}-{p['lastDate']['day']:02d}"
+                   for p in periods]
+    CRUX_META.clear()
+    CRUX_META["periodEnds"] = period_ends
+    CRUX_META["lastReal"] = {}
+
     series = {}
     for api_name, ts in record["metrics"].items():
         key = CRUX_METRIC_MAP.get(api_name)
@@ -643,6 +659,8 @@ def fetch_crux_history(form_factor=None):
             else:
                 vals.append(int(round(float(v))))
         series[key] = vals
+        real_idx = [i for i, v in enumerate(vals) if v is not None]
+        CRUX_META["lastReal"][key] = period_ends[real_idx[-1]] if real_idx and real_idx[-1] < len(period_ends) else None
 
     for key, vals in series.items():
         prev = None
@@ -1493,8 +1511,12 @@ def select_psi_pages(page_list, previous, month):
 
     def last_measured(page):
         prev = prev_by_id.get(page["id"])
-        # "" sorts before any real "YYYY-MM", putting never-measured pages first.
-        return (prev or {}).get("psiCheckedMonth") or ""
+        # "" sorts before any real date, putting never-measured pages first.
+        # Dec 2026: prefer the exact day (psiCheckedAt). Month-only values from
+        # older data ("2026-12") sort before any day in that month
+        # ("2026-12-01"), so pages with no exact date are re-measured first.
+        prev = prev or {}
+        return prev.get("psiCheckedAt") or prev.get("psiCheckedMonth") or ""
 
     ordered = sorted(page_list, key=lambda pg: (last_measured(pg), page_list.index(pg)))
     chosen = {pg["id"] for pg in ordered[:PSI_PAGES_PER_RUN]}
@@ -1515,6 +1537,7 @@ def carry_forward_psi(entry, prev):
     entry["unusedJsKb"] = (prev or {}).get("unusedJsKb")
     entry["seoIssues"] = (prev or {}).get("seoIssues")
     entry["psiCheckedMonth"] = (prev or {}).get("psiCheckedMonth")
+    entry["psiCheckedAt"] = (prev or {}).get("psiCheckedAt")
     entry["psiFresh"] = False
 
 
@@ -1585,6 +1608,7 @@ def run_page_health_scan(previous=None, month=None):
                 entry["unusedJsKb"] = psi["unusedJsKb"]
                 entry["seoIssues"] = psi["seoIssues"]
                 entry["psiCheckedMonth"] = month
+                entry["psiCheckedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
                 entry["psiFresh"] = True
             except Exception as e:
                 print(f"  WARNING: PSI failed for {page['id']}: {e}", file=sys.stderr)
@@ -1895,6 +1919,120 @@ def build_note(new_month, keywords_source, coverage):
             "شهريًا عبر GitHub Action من واجهات Google مباشرة ومن الموقع نفسه.")
 
 
+# ---------------------------------------------------------------------------
+# Dec 2026 site-watch checks. Added after a vendor migration (2 Dec 2026)
+# silently reset WP Rocket's optimisation settings and broke the Sucuri key,
+# and nothing in the report noticed for a week. Each check is best-effort:
+# a failure records an "unknown" status and never fails the run.
+# ---------------------------------------------------------------------------
+
+# Hosts whose TLS certificates are watched. Keep to sites Silah actually runs.
+SSL_WATCH_HOSTS = [
+    "www.silah.com.sa",
+    "tts.silah.com.sa",
+    "silah-tts.com",
+    "royasilah.com.sa",
+    "naraakom.com.sa",
+]
+SSL_WARN_DAYS = 21
+
+
+def check_site_optimization():
+    """Looks at the live homepage exactly as a logged-out visitor gets it
+    (through the Sucuri firewall) and confirms WP Rocket's key optimisations
+    are actually present in the HTML: delayed scripts, Remove Unused CSS and
+    lazy-loaded images. Also reports how old the cached copy is, so a stale
+    firewall cache (8 Dec 2026: Sucuri kept serving a pre-fix copy) is visible.
+
+    Returns a dict with status "ok" / "warn" / "unknown"."""
+    out = {"checkedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "status": "unknown"}
+    try:
+        req = urllib.request.Request(ORIGIN + "/", headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                          "(KHTML, like Gecko) Chrome/120.0 Safari/537.36 SilahReportBot/1.0",
+            "Accept": "text/html",
+        })
+        with urllib.request.urlopen(req, timeout=30) as r:
+            html = r.read().decode("utf-8", errors="replace")
+            sucuri = r.headers.get("x-sucuri-cache")
+    except Exception as e:
+        print(f"  WARNING: site optimisation check could not fetch the homepage: {e}", file=sys.stderr)
+        out["error"] = type(e).__name__
+        return out
+
+    delayed = len(re.findall(r"rocketlazyloadscript", html))
+    used_css = "wpr-usedcss" in html
+    lazy = len(re.findall(r"data-lazy-src", html))
+    rocket = "Performance optimized by WP Rocket" in html or "This website is like a Rocket" in html
+    cached_at = None
+    m = re.search(r"cached@(\d{9,11})", html)
+    if m:
+        try:
+            cached_at = datetime.fromtimestamp(int(m.group(1)), timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+        except (ValueError, OverflowError, OSError):
+            cached_at = None
+    out.update({
+        "delayedScripts": delayed,
+        "removeUnusedCss": used_css,
+        "lazyImages": lazy,
+        "wpRocketActive": rocket,
+        "sucuriCache": sucuri,
+        "cachedAt": cached_at,
+    })
+    problems = []
+    if not rocket:
+        problems.append("wpRocket")
+    if delayed == 0:
+        problems.append("delayJs")
+    if not used_css:
+        problems.append("rucss")
+    out["problems"] = problems
+    out["status"] = "ok" if not problems else "warn"
+    return out
+
+
+def check_ssl_certificates(hosts=None):
+    """Days until each watched host's TLS certificate expires.
+
+    Uses a normal verifying TLS connection. A certificate that has already
+    expired (or doesn't match the host) fails verification — that is reported
+    as status "invalid" with Python's reason, rather than as a crash."""
+    import ssl
+    results = []
+    now = datetime.now(timezone.utc)
+    for host in (hosts or SSL_WATCH_HOSTS):
+        row = {"host": host, "status": "unknown"}
+        try:
+            ctx = ssl.create_default_context()
+            with _socket.create_connection((host, 443), timeout=15) as sock:
+                with ctx.wrap_socket(sock, server_hostname=host) as tls:
+                    cert = tls.getpeercert()
+            not_after = cert.get("notAfter")
+            exp = datetime.strptime(not_after, "%b %d %H:%M:%S %Y %Z").replace(tzinfo=timezone.utc)
+            days = int((exp - now).total_seconds() // 86400)
+            row.update({"expires": exp.strftime("%Y-%m-%d"), "daysLeft": days,
+                        "status": "ok" if days > SSL_WARN_DAYS else ("warn" if days >= 0 else "invalid")})
+        except ssl.SSLCertVerificationError as e:
+            row.update({"status": "invalid", "reason": (getattr(e, "verify_message", None) or str(e))[:120]})
+        except Exception as e:
+            row.update({"status": "unknown", "reason": f"{type(e).__name__}: {e}"[:120]})
+        results.append(row)
+    return {"checkedAt": now.strftime("%Y-%m-%d"), "hosts": results}
+
+
+def append_lab_history(data, mobile, desktop):
+    """Keeps a dated list of the homepage lab scores, one entry per day (the
+    last run of a day wins), so a fix shows up on the report the same day
+    instead of only in the 28-day real-visitor average weeks later."""
+    if mobile is None and desktop is None:
+        return
+    day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    hist = [h for h in (data.get("labHistory") or []) if h.get("date") != day]
+    hist.append({"date": day, "mobile": mobile, "desktop": desktop})
+    hist.sort(key=lambda h: h.get("date") or "")
+    data["labHistory"] = hist[-90:]
+
+
 def main():
     if not API_KEY:
         print("ERROR: PSI_API_KEY env var is missing (set it as a repo secret).", file=sys.stderr)
@@ -2008,6 +2146,7 @@ def main():
             data["mobilePerfMonth"] = test_month
         if desktop_score is not None:
             data["desktopPerfScore"] = desktop_score
+        append_lab_history(data, mobile_score, desktop_score)
         lab = desktop_psi.get("lab") or {}
         if all(lab.get(k) is not None for k in ("fcp", "lcp", "tbt", "cls", "si")):
             data["desktopMetrics"] = [
@@ -2084,6 +2223,12 @@ def main():
                 "ar": f"{AR_MONTHS[m_last-1]} {y_last}",
                 "en": f"{EN_MONTHS_FULL[m_last-1]} {y_last}",
             }
+
+            if CRUX_META.get("periodEnds"):
+                data["cruxFreshness"] = {
+                    "latestPeriodEnd": CRUX_META["periodEnds"][-1],
+                    "lastReal": dict(CRUX_META.get("lastReal") or {}),
+                }
 
             by_key = {m["key"]: m for m in data.get("metrics", [])}
             for key, vals in series.items():
@@ -2235,6 +2380,18 @@ def main():
         print("  Skipped - keywords unchanged this run (see warning above if this is unexpected).")
 
     data["_note"] = build_note(new_month, data.get("keywordsSource", "manual"), coverage)
+
+    print("Checking live optimisation settings and TLS certificates ...")
+    try:
+        data["siteOptimization"] = check_site_optimization()
+        print("  Optimisation:", data["siteOptimization"])
+    except Exception as e:
+        print(f"  WARNING: optimisation check failed: {type(e).__name__}: {e}", file=sys.stderr)
+    try:
+        data["sslStatus"] = check_ssl_certificates()
+        print("  SSL:", data["sslStatus"])
+    except Exception as e:
+        print(f"  WARNING: SSL check failed: {type(e).__name__}: {e}", file=sys.stderr)
 
     # Exact timestamp of THIS run, set unconditionally regardless of which
     # individual sections above succeeded, failed, or were skipped this
