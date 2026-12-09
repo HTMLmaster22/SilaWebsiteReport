@@ -16,7 +16,7 @@
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <!-- PDF export (SEO report download button). Same jsPDF + html2canvas
      versions already used elsewhere on silah.com.sa's own site, so this
      combination is already proven in production rather than a fresh pick. -->
@@ -24,25 +24,28 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
 <style>
   :root{
-    --ink:#0B1D26;
-    --ink-2:#102a36;
-    --paper:#F2F1ED;
-    --paper-card:#FBFAF7;
-    --signal:#E8483A;
-    --teal:#134752;
-    --teal-soft:#1d5e6b;
+    /* Dec 2026: aligned with silah.com.sa — brand red #D2232A, charcoal ink,
+       neutral greys, Almarai type. Status colours (good / needs work / poor)
+       are unchanged so ratings read the same as before. */
+    --ink:#1C1C1E;
+    --ink-2:#2A2A2D;
+    --paper:#F5F5F6;
+    --paper-card:#FFFFFF;
+    --signal:#D2232A;
+    --teal:#2B2D33;
+    --teal-soft:#3B3E46;
     --amber:#B3711F;
     --amber-bg:rgba(193,127,46,0.13);
     --moss:#2F6B49;
     --moss-bg:rgba(76,122,94,0.14);
     --poor:#B23B3B;
     --poor-bg:rgba(178,59,59,0.13);
-    --ink-soft:#46565d;
-    --hair:rgba(11,29,38,0.10);
-    --hair-dark:rgba(247,245,241,0.14);
-    --shadow:0 1px 2px rgba(11,29,38,0.04), 0 8px 24px -12px rgba(11,29,38,0.18);
-    --radius:18px;
-    --maxw:1040px;
+    --ink-soft:#5F6168;
+    --hair:rgba(28,28,30,0.09);
+    --hair-dark:rgba(255,255,255,0.12);
+    --shadow:0 1px 2px rgba(0,0,0,0.04), 0 6px 18px -10px rgba(0,0,0,0.14);
+    --radius:14px;
+    --maxw:1080px;
   }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
@@ -50,11 +53,11 @@
     margin:0;
     background:var(--paper);
     color:var(--ink);
-    font-family:'Cairo','Segoe UI','Tahoma',sans-serif;
+    font-family:'Almarai','Segoe UI','Tahoma',sans-serif;
     -webkit-font-smoothing:antialiased;
     line-height:1.6;
   }
-  .num{ font-family:'JetBrains Mono','Consolas','Courier New',monospace; font-feature-settings:'tnum' 1; }
+  .num{ font-family:'Almarai','Segoe UI','Tahoma',sans-serif; font-variant-numeric:tabular-nums; font-feature-settings:'tnum' 1; font-weight:800; letter-spacing:-.2px; }
   [dir-fix]{ unicode-bidi:isolate; }
   ::selection{ background:var(--signal); color:#fff; }
   a{ color:inherit; }
@@ -85,7 +88,9 @@
   @keyframes liveDot{ 0%{transform:scale(1);opacity:1} 40%{transform:scale(1.35);opacity:1} 70%{transform:scale(1);opacity:0} 100%{transform:scale(1);opacity:1} }
   @keyframes liveRing{ 0%{transform:scale(1);opacity:.55} 100%{transform:scale(2.6);opacity:0} }
   @media (prefers-reduced-motion: reduce){ .brand .dot, .brand .dot::after{ animation:none; } }
-  .brand small{ display:block; font-weight:500; font-size:11px; color:var(--ink-soft); margin-top:1px; }
+  .brand small{ display:block; font-weight:700; font-size:12.5px; color:var(--ink-soft); margin-top:1px; }
+  .brand-logo{ height:42px; width:auto; display:block; }
+  .brand-text{ border-inline-start:1px solid var(--hair); padding-inline-start:12px; }
   .lang-btn{
     background:var(--ink); color:var(--paper);
     border:none; border-radius:100px;
@@ -121,7 +126,7 @@
      indeterminate (striped) if a run goes past its estimate rather than
      sitting at a lying 99%. */
   .refresh-progress{ max-width:520px; margin:8px auto 0; padding:0 16px; }
-  .rp-bar{ height:6px; border-radius:100px; background:rgba(11,29,38,0.10); overflow:hidden; }
+  .rp-bar{ height:6px; border-radius:100px; background:rgba(28,28,30,0.10); overflow:hidden; }
   .rp-fill{
     height:100%; width:0%; border-radius:100px; background:var(--signal);
     transition:width .6s linear;
@@ -137,7 +142,7 @@
     font-size:12px; color:var(--ink-soft); margin-top:6px;
   }
   .rp-times{ display:flex; gap:8px; align-items:center; }
-  .rp-times .num{ font-family:'JetBrains Mono',monospace; font-weight:600; }
+  .rp-times .num{ font-family:'Almarai',sans-serif; font-weight:600; }
 
   /* ===== Hero ===== */
   .hero{
@@ -174,7 +179,7 @@
   .eyebrow{
     display:inline-flex; align-items:center; gap:8px;
     font-size:13px; font-weight:700; letter-spacing:.3px;
-    color:#cdd9da; text-transform:uppercase;
+    color:#D4D4D8; text-transform:uppercase;
     margin:0 0 22px;
   }
   .eyebrow .live{
@@ -189,9 +194,9 @@
   }
   .hero-stat .figure{ display:flex; align-items:baseline; gap:10px; }
   .hero-stat .num{ font-size:clamp(46px,8vw,84px); font-weight:700; line-height:1; }
-  .hero-stat .from .num{ color:#9fb3b8; text-decoration:line-through; text-decoration-color:rgba(232,72,58,.55); text-decoration-thickness:3px; }
+  .hero-stat .from .num{ color:#A1A1AA; text-decoration:line-through; text-decoration-color:rgba(232,72,58,.55); text-decoration-thickness:3px; }
   .hero-stat .to .num{ color:#fff; }
-  .hero-stat .unit{ font-size:14px; color:#a9bcc0; font-weight:600; }
+  .hero-stat .unit{ font-size:14px; color:#B4B4BB; font-weight:600; }
   .hero-arrow{ width:30px; height:18px; flex-shrink:0; align-self:center; color:var(--signal); }
   .hero-arrow svg{ width:100%; height:100%; }
   .improve-badge{
@@ -204,11 +209,11 @@
     font-size:clamp(22px,3.2vw,30px); font-weight:800; margin:0 0 14px; max-width:680px;
   }
   .hero p.lede{
-    font-size:16.5px; color:#cfd9da; max-width:620px; margin:0 0 28px;
+    font-size:16.5px; color:#D4D4D8; max-width:620px; margin:0 0 28px;
   }
   .hero .meta-line{
     display:flex; align-items:center; gap:10px; flex-wrap:wrap;
-    font-size:13px; color:#8fa3a8; border-top:1px solid var(--hair-dark);
+    font-size:13px; color:#9A9AA2; border-top:1px solid var(--hair-dark);
     padding-top:18px;
   }
   .hero .meta-line svg{ width:15px; height:15px; flex-shrink:0; }
@@ -248,7 +253,7 @@
   .stat-pair{ display:flex; gap:32px; flex-wrap:wrap; margin-bottom:26px; padding-bottom:26px; border-bottom:1px solid var(--hair); }
   .stat-pair-item{ display:flex; align-items:baseline; gap:11px; }
   .stat-pair-item .num{ font-size:32px; font-weight:700; }
-  .stat-pair-item .num small{ font-size:15px; font-weight:600; color:var(--ink-soft); font-family:'Cairo',sans-serif; }
+  .stat-pair-item .num small{ font-size:15px; font-weight:600; color:var(--ink-soft); font-family:'Almarai',sans-serif; }
   .stat-pair-item .lbl{ font-size:13px; color:var(--ink-soft); font-weight:700; }
   .stat-pair-item .delta{ font-size:12px; font-weight:800; padding:3px 10px; border-radius:100px; }
   .stat-pair-item .delta.up{ background:var(--moss-bg); color:var(--moss); }
@@ -264,7 +269,7 @@
   }
   .acc-trigger:hover .acc-name{ color:var(--teal); }
   .acc-num{
-    font-size:12px; font-weight:700; color:#9aa6ab; width:26px; flex-shrink:0;
+    font-size:12px; font-weight:700; color:#A1A1AA; width:26px; flex-shrink:0;
   }
   .acc-name-wrap{ flex:1; min-width:0; }
   .acc-name{ font-size:17px; font-weight:800; transition:color .15s ease; }
@@ -299,7 +304,7 @@
   .chart-box{ background:var(--paper-card); border:1px solid var(--hair); border-radius:14px; padding:18px 18px 10px; }
   .chart-title{ font-size:11.5px; font-weight:700; color:var(--ink-soft); text-transform:uppercase; letter-spacing:.4px; margin-bottom:10px; }
   .trend-svg{ width:100%; height:120px; display:block; }
-  .chart-range{ display:flex; justify-content:space-between; font-size:10.5px; color:#9aa6ab; margin-top:6px; }
+  .chart-range{ display:flex; justify-content:space-between; font-size:10.5px; color:#A1A1AA; margin-top:6px; }
 
   @media (max-width:760px){
     .cards{ grid-template-columns:1fr; }
@@ -384,7 +389,7 @@
   .issue-detail-label{ font-weight:800; color:var(--ink); margin-bottom:2px; }
   .issue-detail-more{ opacity:.65; font-style:italic; }
   .cell-num{ font-size:15px; font-weight:700; }
-  .cell-dash{ color:#b7bfc2; }
+  .cell-dash{ color:#B4B4BB; }
   @media (max-width:700px){
     .kw-table{ font-size:13px; }
     .kw-table th:nth-child(3), .kw-table td:nth-child(3){ display:none; }
@@ -410,7 +415,7 @@
   .device-legend .v{ margin-inline-start:auto; font-weight:700; }
   .device-note{ font-size:14.5px; color:var(--ink-soft); }
   .device-note strong{ color:var(--ink); }
-  .excluded-tag{ display:inline-block; font-size:10px; font-weight:700; color:var(--ink-soft); background:rgba(11,29,38,0.06); border-radius:100px; padding:2px 8px; margin-inline-start:8px; vertical-align:middle; }
+  .excluded-tag{ display:inline-block; font-size:10px; font-weight:700; color:var(--ink-soft); background:rgba(28,28,30,0.06); border-radius:100px; padding:2px 8px; margin-inline-start:8px; vertical-align:middle; }
   @media (max-width:760px){ .device-grid{ grid-template-columns:1fr; } }
 
   /* ===== Device toggle ===== */
@@ -420,11 +425,11 @@
   }
   .device-btn{
     background:none; border:none; padding:8px 16px; border-radius:100px;
-    font-size:13px; font-weight:700; color:#9fb3b8; font-family:'Cairo',sans-serif;
+    font-size:13px; font-weight:700; color:#A1A1AA; font-family:'Almarai',sans-serif;
     display:flex; align-items:center; gap:7px; transition:background .15s ease, color .15s ease;
   }
   .device-btn svg{ width:15px; height:15px; }
-  .device-btn:hover{ color:#dfe9ea; }
+  .device-btn:hover{ color:#E7E7EA; }
   .device-btn.is-active{ background:var(--signal); color:#fff; }
 
   /* ===== Range filter ===== */
@@ -435,7 +440,7 @@
   .range-btn{
     background:none; border:none; padding:9px 18px; border-radius:100px;
     font-size:13.5px; font-weight:700; color:var(--ink-soft);
-    font-family:'Cairo',sans-serif; transition:background .15s ease, color .15s ease;
+    font-family:'Almarai',sans-serif; transition:background .15s ease, color .15s ease;
   }
   .range-btn:hover{ color:var(--ink); }
   .range-btn.is-active{ background:var(--ink); color:var(--paper); }
@@ -494,7 +499,7 @@
      own browser. */
   #pdfPrintable{
     position:fixed; top:0; inset-inline-start:-99999px; width:900px;
-    background:#fff; color:#211C1C; font-family:'Cairo',sans-serif;
+    background:#fff; color:#211C1C; font-family:'Almarai',sans-serif;
     padding:0; font-size:13px; line-height:1.75;
     --pb:#8E1E22;      /* brand red        */
     --pb-dark:#5E1317;
@@ -584,10 +589,10 @@
 
   #pdfPrintable .pdf-foot{ margin-top:18px; padding-top:12px; border-top:1px solid var(--pline); font-size:10.5px; color:var(--pi-soft); line-height:1.7; }
 
-  footer{ background:var(--ink); color:#aebcc0; padding:44px 0 36px; }
+  footer{ background:var(--ink); color:#B4B4BB; padding:44px 0 36px; }
   footer h4{ color:#fff; font-size:15px; margin:0 0 10px; }
   footer p{ font-size:13.5px; line-height:1.75; max-width:680px; margin:0 0 14px; }
-  .foot-credit{ font-size:12.5px; color:#7c8d92; border-top:1px solid var(--hair-dark); padding-top:18px; margin-top:18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+  .foot-credit{ font-size:12.5px; color:#85858D; border-top:1px solid var(--hair-dark); padding-top:18px; margin-top:18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
 
   /* reduced motion */
   @media (prefers-reduced-motion: reduce){
@@ -704,10 +709,11 @@
 <header class="topbar">
   <div class="wrap">
     <div class="brand">
-      <span class="dot"></span>
-      <span>
-        <span data-i18n="brandName">صلة</span>
-        <small data-i18n="brandSub">تقنية المعلومات</small>
+      <img class="brand-logo" src="https://www.silah.com.sa/wp-content/uploads/2025/09/logosilah_compressed.avif" alt="صلة" width="66" height="42"
+           onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+      <span class="dot" hidden></span>
+      <span class="brand-text">
+        <small data-i18n="brandSub">تقرير أداء الموقع</small>
       </span>
     </div>
     <button class="refresh-btn" id="refreshBtn" type="button">
@@ -890,12 +896,12 @@
         <div class="stackbar">
           <div class="seg" id="devSegPhone" style="width:73%;background:var(--teal);">73%</div>
           <div class="seg" id="devSegDesktop" style="width:24%;background:var(--signal);">24%</div>
-          <div class="seg" id="devSegTablet" style="width:3%;background:#c7c2b4;color:var(--ink);">‎</div>
+          <div class="seg" id="devSegTablet" style="width:3%;background:#C9C9CF;color:var(--ink);">‎</div>
         </div>
         <ul class="device-legend">
           <li><span class="sw" style="background:var(--teal)"></span><span data-i18n="deviceLegendPhone">جوال</span><span class="v num" id="devVPhone">73%</span></li>
           <li><span class="sw" style="background:var(--signal)"></span><span data-i18n="deviceLegendDesktop">كمبيوتر مكتبي</span><span class="v num" id="devVDesktop">24%</span></li>
-          <li><span class="sw" style="background:#c7c2b4"></span><span data-i18n="deviceLegendTablet">جهاز لوحي</span><span class="v num" id="devVTablet">3%</span></li>
+          <li><span class="sw" style="background:#C9C9CF"></span><span data-i18n="deviceLegendTablet">جهاز لوحي</span><span class="v num" id="devVTablet">3%</span></li>
         </ul>
       </div>
       <p class="device-note" data-i18n="deviceNote">٣ من كل ٤ زوّار يفتحون الموقع من الجوال — لهذا تركّز هذه البيانات على تجربة الجوال تحديداً، فهي التجربة التي يشعر بها أغلب زوّار الموقع فعلياً.</p>
@@ -1012,7 +1018,7 @@
     background:var(--paper-card); border:1px solid var(--hair); border-radius:14px;
     padding:18px; box-shadow:var(--shadow); text-align:center;
   }
-  #issueBoard .ib-sum-card .n{ font-size:30px; font-weight:700; font-family:'JetBrains Mono',monospace; }
+  #issueBoard .ib-sum-card .n{ font-size:30px; font-weight:800; font-family:'Almarai',sans-serif; font-variant-numeric:tabular-nums; }
   #issueBoard .ib-sum-card .l{ font-size:12.5px; color:var(--ink-soft); font-weight:600; margin-top:4px; }
   #issueBoard .ib-sum-card.tech .n{ color:var(--teal); }
   #issueBoard .ib-sum-card.mkt .n{ color:var(--amber); }
@@ -1030,7 +1036,7 @@
   #issueBoard .ib-tab{
     background:none; border:none; padding:9px 16px; border-radius:100px;
     font-size:13.5px; font-weight:700; color:var(--ink-soft);
-    font-family:'Cairo',sans-serif; transition:background .15s, color .15s;
+    font-family:'Almarai',sans-serif; transition:background .15s, color .15s;
   }
   #issueBoard .ib-tab:hover{ color:var(--ink); }
   #issueBoard .ib-tab.is-active{ background:var(--ink); color:var(--paper); }
@@ -1048,7 +1054,7 @@
   }
   #issueBoard .ib-group.sev-high{ border-inline-start-color:var(--poor); }
   #issueBoard .ib-group.sev-medium{ border-inline-start-color:var(--amber); }
-  #issueBoard .ib-group.sev-low{ border-inline-start-color:#b7bfc2; }
+  #issueBoard .ib-group.sev-low{ border-inline-start-color:#B4B4BB; }
   #issueBoard .ib-g-head{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; flex-wrap:wrap; }
   #issueBoard .ib-g-title{ font-size:14.5px; font-weight:800; color:var(--ink); }
   #issueBoard .ib-g-meta{ display:flex; align-items:center; gap:7px; flex-shrink:0; }
@@ -1057,7 +1063,7 @@
   }
   #issueBoard .ib-sev.high{ background:var(--poor-bg); color:var(--poor); }
   #issueBoard .ib-sev.medium{ background:var(--amber-bg); color:var(--amber); }
-  #issueBoard .ib-sev.low{ background:rgba(11,29,38,0.06); color:var(--ink-soft); }
+  #issueBoard .ib-sev.low{ background:rgba(28,28,30,0.06); color:var(--ink-soft); }
   #issueBoard .ib-count{
     font-size:11.5px; font-weight:800; padding:3px 10px; border-radius:100px;
     background:rgba(19,71,82,0.09); color:var(--teal); white-space:nowrap;
@@ -1088,7 +1094,7 @@
   #issueBoard .ib-delta{ font-size:12.5px; font-weight:800; padding:3px 10px; border-radius:100px; font-family:'JetBrains Mono',monospace; }
   #issueBoard .ib-delta.up{ background:var(--moss-bg); color:var(--moss); }
   #issueBoard .ib-delta.down{ background:var(--poor-bg); color:var(--poor); }
-  #issueBoard .ib-delta.flat{ background:rgba(11,29,38,0.06); color:var(--ink-soft); }
+  #issueBoard .ib-delta.flat{ background:rgba(28,28,30,0.06); color:var(--ink-soft); }
 </style>
 
 <script>
@@ -1523,7 +1529,7 @@
   #indexCleanup .ic-ok   .n{ color:var(--moss); }
   #indexCleanup .ic-all  .n{ color:var(--teal); }
   #indexCleanup .ic-open{
-    display:inline-block; background:var(--teal); color:#F7F5F1; text-decoration:none;
+    display:inline-block; background:var(--teal); color:#F5F5F6; text-decoration:none;
     padding:12px 26px; border-radius:999px; font-weight:700; font-size:14.5px;
   }
   #indexCleanup .ic-open:hover{ background:var(--teal-soft); }
@@ -1681,7 +1687,7 @@
   /* ---------------- i18n ---------------- */
   const dict = {
     ar: {
-      brandName:"صلة", brandSub:"تقنية المعلومات", langToggleLabel:"English",
+      brandName:"صلة", brandSub:"تقرير أداء الموقع", langToggleLabel:"English",
       refreshBtnLabel:"تحديث البيانات الآن", refreshBtnBusy:"جاري التحديث…",
       refreshStatusWait:"سيستغرق حوالي ٩ دقائق. لا تغلق الصفحة، بس تقدر تكمل تصفحها.",
       refreshStatusGenericErr:"صار خطأ غير متوقع، جرّب مرة ثانية بعد شوي.",
@@ -1878,7 +1884,7 @@
       calendarMonths:["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"]
     },
     en: {
-      brandName:"Silah", brandSub:"Information Technology", langToggleLabel:"العربية",
+      brandName:"Silah", brandSub:"Website performance report", langToggleLabel:"العربية",
       refreshBtnLabel:"Refresh data now", refreshBtnBusy:"Refreshing…",
       refreshStatusWait:"Takes about 9 minutes. Don't close the page — feel free to keep browsing though.",
       refreshStatusGenericErr:"Something unexpected went wrong, try again in a bit.",
@@ -3276,18 +3282,18 @@
     }
     if(data.length===1){
       const cy = y(data[0]).toFixed(1), cx=(w/2).toFixed(1);
-      svg += `<line x1="${pad}" y1="${cy}" x2="${w-pad}" y2="${cy}" stroke="#134752" stroke-width="2" stroke-dasharray="4,5" opacity=".55"/>`;
-      svg += `<circle cx="${cx}" cy="${cy}" r="5.5" fill="#E8483A"/>`;
+      svg += `<line x1="${pad}" y1="${cy}" x2="${w-pad}" y2="${cy}" stroke="#2B2D33" stroke-width="2" stroke-dasharray="4,5" opacity=".55"/>`;
+      svg += `<circle cx="${cx}" cy="${cy}" r="5.5" fill="#D2232A"/>`;
       svgEl.innerHTML = svg;
       return;
     }
     const x = i => pad + (i/(data.length-1)) * (w - pad*2);
     let d = "";
     data.forEach((v,i)=>{ d += (i===0?"M":"L") + x(i).toFixed(1) + "," + y(v).toFixed(1) + " "; });
-    svg += `<path d="${d}" fill="none" stroke="#134752" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+    svg += `<path d="${d}" fill="none" stroke="#2B2D33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`;
     data.forEach((v,i)=>{
       const isEnd = i===data.length-1;
-      svg += `<circle cx="${x(i).toFixed(1)}" cy="${y(v).toFixed(1)}" r="${isEnd?4.2:0}" fill="#E8483A"/>`;
+      svg += `<circle cx="${x(i).toFixed(1)}" cy="${y(v).toFixed(1)}" r="${isEnd?4.2:0}" fill="#D2232A"/>`;
     });
     svgEl.innerHTML = svg;
   }
@@ -3799,7 +3805,7 @@
       const valEl = document.querySelector(`[data-acc="val-${m.key}"]`);
       if(valEl) valEl.textContent = fmt(m.data[m.data.length-1], m) + (m.unit?(m.unit==="s"?"s":"ms"):"");
       const badgeEl = document.querySelector(`[data-acc="badge-${m.key}"]`);
-      if(badgeEl) badgeEl.textContent = cls==="good"?d.badgeGood:(cls==="ni"?d.badgeNI:d.badgePoor);
+      if(badgeEl){ badgeEl.className = "badge " + cls; badgeEl.textContent = cls==="good"?d.badgeGood:(cls==="ni"?d.badgeNI:d.badgePoor); }
     });
     if(currentDevice==="mobile"){
       const [rs, re] = rangeStartEndLabels(currentRange, lang);
