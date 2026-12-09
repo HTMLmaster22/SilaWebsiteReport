@@ -89,8 +89,9 @@
   @keyframes liveRing{ 0%{transform:scale(1);opacity:.55} 100%{transform:scale(2.6);opacity:0} }
   @media (prefers-reduced-motion: reduce){ .brand .dot, .brand .dot::after{ animation:none; } }
   .brand small{ display:block; font-weight:700; font-size:12.5px; color:var(--ink-soft); margin-top:1px; }
-  .brand-logo{ height:42px; width:auto; display:block; }
+  .brand-logo{ height:40px; width:auto; display:block; }
   .brand-text{ border-inline-start:1px solid var(--hair); padding-inline-start:12px; }
+  @media (max-width:560px){ .brand-text{ display:none; } .brand-logo{ height:34px; } }
   .lang-btn{
     background:var(--ink); color:var(--paper);
     border:none; border-radius:100px;
@@ -709,9 +710,7 @@
 <header class="topbar">
   <div class="wrap">
     <div class="brand">
-      <img class="brand-logo" src="https://www.silah.com.sa/wp-content/uploads/2025/09/logosilah_compressed.avif" alt="صلة" width="66" height="42"
-           onerror="this.hidden=true;this.nextElementSibling.hidden=false">
-      <span class="dot" hidden></span>
+      <img class="brand-logo" src="assets/silah-logo.png" alt="صلة" width="109" height="40">
       <span class="brand-text">
         <small data-i18n="brandSub">تقرير أداء الموقع</small>
       </span>
